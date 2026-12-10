@@ -1,1 +1,239 @@
 
+/* =========================================
+   THE TS ZODIAC
+   Cosmic black · Antique gold · Starlight
+========================================= */
+
+:root {
+  --cosmic-black: #080808;
+  --soft-black: #171717;
+  --antique-gold: #B08D50;
+  --champagne-gold: #D4B779;
+  --starlight-ivory: #F3EBD9;
+  --muted-gold: #746344;
+
+  --heading-font: 'Cormorant Garamond', serif;
+  --body-font: 'DM Sans', sans-serif;
+}
+
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cosmic-black);
+  color: var(--starlight-ivory);
+  font-family: var(--body-font);
+  line-height: 1.7;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px 90px;
+  text-align: center;
+}
+
+.hero-banner {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  margin: 0 auto 35px;
+}
+
+.hero-intro {
+  max-width: 700px;
+}
+
+.eyebrow {
+  color: var(--antique-gold);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+  font-weight: 500;
+}
+
+.hero h1 {
+  color: var(--champagne-gold);
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 1.05;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  color: var(--starlight-ivory);
+  font-family: var(--heading-font);
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-style: italic;
+}
+
+.intro-copy {
+  color: #BEB6A7;
+  font-size: 0.9rem;
+  margin: 20px auto 30px;
+  max-width: 480px;
+}
+
+.hero-link {
+  display: inline-block;
+  padding: 11px 28px;
+  border: 1px solid var(--antique-gold);
+  color: var(--champagne-gold);
+  font-size: 0.75rem;
+  letter-spacing: 0.13em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.hero-link:hover {
+  background: var(--antique-gold);
+  color: var(--cosmic-black);
+}
+
+/* PROJECTS */
+
+.projects {
+  padding: 85px 24px 110px;
+  text-align: center;
+  border-top: 1px solid rgba(176, 141, 80, 0.25);
+}
+
+.projects h2 {
+  color: var(--champagne-gold);
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+  margin-bottom: 50px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.project-card {
+  padding: 38px 28px;
+  border: 1px solid rgba(176, 141, 80, 0.35);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.035),
+    rgba(255, 255, 255, 0.005)
+  );
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.project-card:hover {
+  border-color: var(--champagne-gold);
+  transform: translateY(-5px);
+}
+
+.project-card h3 {
+  color: var(--champagne-gold);
+  font-size: 2rem;
+  margin-bottom: 14px;
+}
+
+.project-card p {
+  color: #BEB6A7;
+  font-size: 0.85rem;
+  margin-bottom: 25px;
+}
+
+.project-card a {
+  color: var(--antique-gold);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.project-card a:hover {
+  color: var(--champagne-gold);
+}
+
+/* FOOTER */
+
+footer {
+  padding: 35px 20px;
+  border-top: 1px solid rgba(176, 141, 80, 0.25);
+  text-align: center;
+}
+
+footer p:first-child {
+  color: var(--champagne-gold);
+  font-family: var(--heading-font);
+  font-size: 1.8rem;
+}
+
+footer p:last-child {
+  color: #8F8779;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: auto;
+    padding: 35px 18px 75px;
+  }
+
+  .hero-banner {
+    margin-bottom: 25px;
+  }
+
+  .projects {
+    padding: 65px 20px 80px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .project-card {
+    padding: 30px 24px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
