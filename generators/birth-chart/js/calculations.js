@@ -128,10 +128,13 @@ const hasBirthTime = Boolean(birthTime);
     const { chart } = await loadEphemeris();
 
 
-    // Assemble the local birth date and time
+    // Assemble the local birth date and time.
+// Use noon as a reference when the birth time is unknown.
 
-    const localBirthTime =
-        birthDate + "T" + birthTime + ":00";
+const calculationTime = birthTime || "12:00";
+
+const localBirthTime =
+    birthDate + "T" + calculationTime + ":00";
 
 
     // Request the planetary calculations
