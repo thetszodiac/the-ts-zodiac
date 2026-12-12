@@ -1,3 +1,4 @@
+
 /* =========================================
    THE TS ZODIAC — BIRTH CHART CALCULATIONS
    ========================================= */
@@ -103,13 +104,10 @@ async function calculateBirthChart(
 
     // Check that all required details are available
 
-if (!birthDate || !location) {
-    throw new Error(
-        "Please provide your birth date and location."
-    );
-}
-
-const hasBirthTime = Boolean(birthTime);
+    if (!birthDate || !birthTime || !location) {
+        throw new Error(
+            "Please provide your birth date, time and location."
+        );
     }
 
     if (
@@ -128,13 +126,10 @@ const hasBirthTime = Boolean(birthTime);
     const { chart } = await loadEphemeris();
 
 
-    // Assemble the local birth date and time.
-// Use noon as a reference when the birth time is unknown.
+    // Assemble the local birth date and time
 
-const calculationTime = birthTime || "12:00";
-
-const localBirthTime =
-    birthDate + "T" + calculationTime + ":00";
+    const localBirthTime =
+        birthDate + "T" + birthTime + ":00";
 
 
     // Request the planetary calculations
@@ -178,13 +173,11 @@ const localBirthTime =
         calculated.bodies.moon
     );
 
-    const rising = hasBirthTime
-    ? preparePlacement(
+    const rising = preparePlacement(
         "ascendant",
         "Rising",
         calculated.angles?.ascendant
-    )
-    : null;
+    );
 
 
     // 6. PLANETARY PLACEMENTS
@@ -232,9 +225,11 @@ const localBirthTime =
 
     return {
 
-        bigThree: hasBirthTime
-    ? [sun, moon, rising]
-    : [sun, moon],
+        bigThree: [
+            sun,
+            moon,
+            rising
+        ],
 
         planetary: planetary,
 
@@ -244,9 +239,7 @@ const localBirthTime =
 
             date: birthDate,
 
-            time: birthTime || null,
-
-            hasBirthTime: hasBirthTime,
+            time: birthTime,
 
             location: location.name,
 
@@ -260,17 +253,15 @@ const localBirthTime =
 
         calculationDetails: {
 
-    zodiac: "Tropical",
+            zodiac: "Tropical",
 
-    lilith: "Mean Black Moon Lilith",
+            lilith: "Mean Black Moon Lilith",
 
-    library: "Falcon Ephemeris",
+            library: "Falcon Ephemeris",
 
-    libraryVersion: "0.2.1",
+            libraryVersion: "0.2.1"
 
-    birthTimeKnown: hasBirthTime
-
-}
+        }
 
     };
 
@@ -280,4 +271,3 @@ const localBirthTime =
 // 9. MAKE THE FUNCTION AVAILABLE TO THE WEBSITE
 
 window.calculateBirthChart = calculateBirthChart;
-
