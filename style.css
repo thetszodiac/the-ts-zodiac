@@ -87,14 +87,14 @@ h3 {
 }
 
 .hero h1 {
-  color: var(--champagne-gold);
+  color: var(--starlight-ivory);
   font-size: clamp(1.5rem, 4vw, 2.2rem);
   line-height: 1.2;
   margin-bottom: 12px;
 }
 
 .tagline {
-  color: var(--starlight-ivory);
+  color: var(--champagne-gold);
   font-family: var(--heading-font);
   font-size: clamp(1.2rem, 3vw, 1.65rem);
   font-style: italic;
