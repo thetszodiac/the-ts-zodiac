@@ -141,11 +141,17 @@ h3 {
 /* PROJECTS */
 
 .projects {
+  display: none;
   position: relative;
   isolation: isolate;
   padding: 85px 24px 110px;
   text-align: center;
   border-top: 1px solid rgba(176, 141, 80, 0.25);
+}
+
+.projects.is-visible {
+  display: block;
+  scroll-margin-top: 120px;
 }
 
 /* RANDOM CELESTIAL STAR FIELD */
