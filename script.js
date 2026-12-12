@@ -1,19 +1,15 @@
 
-// Create regenerating celestial stars
+// Create independently twinkling celestial stars
 document.addEventListener("DOMContentLoaded", () => {
   const projects = document.querySelector(".projects");
-
   if (!projects) return;
 
   const starField = document.createElement("div");
   starField.classList.add("star-field");
   starField.setAttribute("aria-hidden", "true");
-
   projects.prepend(starField);
 
   const starCount = 24;
-  const stars = [];
-
   const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
   ).matches;
@@ -29,16 +25,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
     randomPosition(star);
 
-    starField.appendChild(star);
-    stars.push(star);
+    if (reducedMotion) {
+      star.style.animation = "none";
+      star.style.opacity = "0.2";
+    } else {
+      const duration = 4 + Math.random() * 4;
+      star.style.animationDuration = `${duration}s`;
+      star.style.animationDelay = `${-Math.random() * duration}s`;
 
-    if (!reducedMotion) {
       star.addEventListener("animationiteration", () => {
         randomPosition(star);
       });
-    } else {
-      star.style.animation = "none";
-      star.style.opacity = "0.25";
     }
+
+    starField.appendChild(star);
   }
 });
