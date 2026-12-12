@@ -29,9 +29,9 @@ document.addEventListener("DOMContentLoaded", () => {
       star.style.animation = "none";
       star.style.opacity = "0.2";
     } else {
-      const duration = 4 + Math.random() * 4;
-      star.style.animationDuration = `${duration}s`;
-      star.style.animationDelay = `${-Math.random() * duration}s`;
+      const duration = 4 + Math.random() * 5;
+star.style.animationDuration = `${duration}s`;
+star.style.animationDelay = `${-Math.random() * duration}s`;
 
       star.addEventListener("animationiteration", () => {
         randomPosition(star);
