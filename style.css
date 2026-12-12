@@ -173,12 +173,20 @@ h3 {
     0% 50%,
     39% 39%
   );
-  filter: drop-shadow(0 0 2px rgba(212,183,121,0.5));
-  opacity: 0.3;
-  transition:
-    left 5s ease-in-out,
-    top 5s ease-in-out,
-    opacity 3s ease;
+  filter: drop-shadow(0 0 3px rgba(212,183,121,0.6));
+  opacity: 0;
+  animation: star-twinkle 4s ease-in-out infinite;
+}
+
+@keyframes star-twinkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
 }
 
 .projects > *:not(.star-field) {
