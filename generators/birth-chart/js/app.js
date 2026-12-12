@@ -92,13 +92,13 @@ async function generateBirthChart(event) {
 
     const location = window.birthChartLocation;
 
-    if (!birthDate || !birthTime || !birthPlaceField.value.trim()) {
+    if (!birthDate || !birthPlaceField.value.trim()) {
 
-        formError.textContent =
-            "Please complete all your birth details.";
+    formError.textContent =
+        "Please enter your birth date and birthplace.";
 
-        return;
-    }
+    return;
+}
 
     // Ensure a recognised birthplace has been selected
 
