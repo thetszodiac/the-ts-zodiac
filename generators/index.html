@@ -1,1 +1,93 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+
+  <meta
+    name="description"
+    content="Explore The TS Zodiac generators: birth charts, Taylor Swift Big Three combinations and surprise song mashups."
+  >
+
+  <title>Generators | The TS Zodiac</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="generators.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" aria-label="Return to The TS Zodiac homepage">
+      <img
+        src="../assets/TSZ-banner.PNG"
+        alt="The TS Zodiac celestial banner"
+        class="hero-banner"
+      >
+    </a>
+  </header>
+
+  <main>
+
+    <section class="generators-intro">
+      <p class="eyebrow">Explore the universe</p>
+
+      <h1>The Generators</h1>
+
+      <p class="intro-copy">
+        A little astrology, a little Taylor Swift, and a whole lot of cosmic
+        coincidence. Discover what the stars have written for you.
+      </p>
+    </section>
+
+    <section class="generator-selector" aria-label="Choose a generator">
+
+      <button class="generator-button" data-generator="birth-chart">
+        <span class="button-title">Birth Chart</span>
+        <span class="button-description">Map your cosmic blueprint</span>
+      </button>
+
+      <button class="generator-button" data-generator="big-three">
+        <span class="button-title">Big Three</span>
+        <span class="button-description">Find your astrological soundtrack</span>
+      </button>
+
+      <button class="generator-button" data-generator="surprise-songs">
+        <span class="button-title">Surprise Songs</span>
+        <span class="button-description">Discover your cosmic mashup</span>
+      </button>
+
+    </section>
+
+    <section
+      class="generator-display"
+      id="generator-display"
+      aria-live="polite"
+      hidden
+    >
+      <div class="generator-placeholder">
+        <p>Select a generator above to begin.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 The TS Zodiac</p>
+    <p>An independent fan project.<br>Not affiliated with Taylor Swift.</p>
+  </footer>
+
+  <script src="generators.js"></script>
+
+</body>
+</html>
