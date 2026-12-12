@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,15 +9,7 @@
 
     <title>The TS Zodiac x Birth Chart Generator</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
-    rel="stylesheet"
->
-
-<link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -25,12 +18,11 @@
 
         <!-- BRAND -->
         <header class="site-header">
-            <div class="brand">✨ The TS Zodiac ✨</div>
 
             <h1>Your Birth Chart</h1>
 
             <p class="intro">
-            BIRTH CHART INTRO GOES HERE
+            Enter your birth details below to reveal your planetary placements and uncover the signs written in your stars.
             </p>
         </header>
 
@@ -38,7 +30,7 @@
         <!-- BIRTH DETAILS FORM -->
         <section class="birth-details">
 
-            <h2 class="section-heading">Your Details</h2>
+            <h2 class="section-heading">Your Birth Details</h2>
 
             <form id="birthChartForm">
 
@@ -58,20 +50,20 @@
 
                 <div class="form-group">
 
-    <label for="birthTime">Time of birth (optional)</label>
+                    <label for="birthTime">Time of birth</label>
 
-    <input
-        type="time"
-        id="birthTime"
-        name="birthTime"
-    >
+                    <input
+                        type="time"
+                        id="birthTime"
+                        name="birthTime"
+                        required
+                    >
 
-    <p class="field-note">
-        Use your exact time of birth for the most accurate results. Don't know your birth time? You can still
-        discover your planetary placements, however this will not include a Rising sign or placement degrees.
-    </p>
+                    <p class="field-note">
+                        For the most accurate results, use your exact birth time.
+                    </p>
 
-</div>
+                </div>
 
 
                 <div class="form-group">
@@ -210,6 +202,8 @@
             </div>
 
         </section>
+
+
     </main>
 
 
@@ -221,5 +215,4 @@
 
 </body>
 </html>
-
 
