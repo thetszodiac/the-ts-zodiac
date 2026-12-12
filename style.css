@@ -147,7 +147,7 @@ h3 {
 
 .projects.is-visible {
   display: block;
-  scroll-margin-top: 120px;
+  scroll-margin-top: 20px;
 }
 
 /* RANDOM CELESTIAL STAR FIELD */
