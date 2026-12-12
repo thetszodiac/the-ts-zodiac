@@ -75,7 +75,7 @@ function formatBirthTime(timeString) {
 
 /* 5. DISPLAY A SINGLE PLACEMENT */
 
-function createPlacementRow(placement) {
+function createPlacementRow(placement, showDegrees = true) {
 
     const row = document.createElement("div");
 
@@ -99,14 +99,17 @@ function createPlacementRow(placement) {
     sign.textContent = formatSign(placement.sign);
 
 
-    const degree = document.createElement("small");
-
-    degree.textContent = formatDegrees(placement.longitude);
-
-
     value.appendChild(sign);
 
-    value.appendChild(degree);
+    if (showDegrees) {
+
+        const degree = document.createElement("small");
+
+        degree.textContent = formatDegrees(placement.longitude);
+
+        value.appendChild(degree);
+
+    }
 
 
     row.appendChild(name);
@@ -121,7 +124,7 @@ function createPlacementRow(placement) {
 
 /* 6. DISPLAY PLACEMENT LISTS */
 
-function renderPlacementList(containerId, placements) {
+function renderPlacementList(containerId, placements, showDegrees = true) {
 
     const container = document.getElementById(containerId);
 
@@ -130,7 +133,7 @@ function renderPlacementList(containerId, placements) {
     placements.forEach(placement => {
 
         container.appendChild(
-            createPlacementRow(placement)
+            createPlacementRow(placement, showDegrees)
         );
 
     });
@@ -140,7 +143,7 @@ function renderPlacementList(containerId, placements) {
 
 /* 7. POPULATE THE BIG THREE */
 
-function renderBigThree(placements) {
+function renderBigThree(placements, hasBirthTime) {
 
     const elements = {
 
@@ -160,6 +163,39 @@ function renderBigThree(placements) {
         }
 
     };
+
+
+    // Show or hide the Rising card
+
+    const risingCard = document
+        .getElementById("risingSign")
+        .closest(".placement-card");
+
+    risingCard.hidden = !hasBirthTime;
+
+
+    placements.forEach(placement => {
+
+        const element = elements[placement.key];
+
+        if (!element) return;
+
+
+        document.getElementById(element.sign).textContent =
+            formatSign(placement.sign);
+
+
+        const degreeElement = document.getElementById(element.degree);
+
+        degreeElement.textContent = hasBirthTime
+            ? formatDegrees(placement.longitude)
+            : "";
+
+        degreeElement.hidden = !hasBirthTime;
+
+    });
+
+}
 
 
     placements.forEach(placement => {
@@ -194,15 +230,29 @@ function renderBirthSummary(details) {
     ).join(", ");
 
 
-    const summary = [
-        formatBirthDate(details.date),
-        formatBirthTime(details.time),
-        location
-    ].join(" · ");
+    const summaryParts = [
+        formatBirthDate(details.date)
+    ];
+
+    if (details.hasBirthTime) {
+
+        summaryParts.push(formatBirthTime(details.time));
+
+    }
+
+    summaryParts.push(location);
 
 
-    document.getElementById("birthSummary").textContent =
-        summary;
+    let summary = summaryParts.join(" · ");
+
+    if (!details.hasBirthTime) {
+
+        summary += " · Birth time unknown — calculated using a noon reference. Some placements may vary if a planet changed signs during the day.";
+
+    }
+
+
+    document.getElementById("birthSummary").textContent = summary;
 
 }
 
@@ -220,23 +270,27 @@ function renderBirthChartResults(chart) {
 
     // Big Three
 
-    renderBigThree(chart.bigThree);
+const hasBirthTime = chart.birthDetails.hasBirthTime;
+
+renderBigThree(chart.bigThree, hasBirthTime);
 
 
     // Planetary placements
 
     renderPlacementList(
-        "planetaryPlacements",
-        chart.planetary
-    );
+    "planetaryPlacements",
+    chart.planetary,
+    hasBirthTime
+);
 
 
     // Additional placements
 
     renderPlacementList(
-        "additionalPlacements",
-        chart.additional
-    );
+    "additionalPlacements",
+    chart.additional,
+    hasBirthTime
+);
 
 
     // Birth details
