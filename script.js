@@ -19,25 +19,37 @@ document.addEventListener("DOMContentLoaded", () => {
     star.style.top = `${Math.random() * 96 + 2}%`;
   }
 
+  function scheduleTwinkle(star) {
+    const wait = 500 + Math.random() * 5000;
+
+    setTimeout(() => {
+      randomPosition(star);
+
+      star.style.opacity = (
+        0.12 + Math.random() * 0.28
+      ).toFixed(2);
+
+      const visibleTime = 700 + Math.random() * 1600;
+
+      setTimeout(() => {
+        star.style.opacity = "0";
+        scheduleTwinkle(star);
+      }, visibleTime);
+
+    }, wait);
+  }
+
   for (let i = 0; i < starCount; i++) {
     const star = document.createElement("span");
     star.classList.add("twinkle-star");
 
     randomPosition(star);
+    starField.appendChild(star);
 
     if (reducedMotion) {
-      star.style.animation = "none";
       star.style.opacity = "0.2";
     } else {
-      const duration = 4 + Math.random() * 5;
-star.style.animationDuration = `${duration}s`;
-star.style.animationDelay = `${-Math.random() * duration}s`;
-
-      star.addEventListener("animationiteration", () => {
-        randomPosition(star);
-      });
+      scheduleTwinkle(star);
     }
-
-    starField.appendChild(star);
   }
 });
