@@ -178,11 +178,13 @@ const localBirthTime =
         calculated.bodies.moon
     );
 
-    const rising = preparePlacement(
+    const rising = hasBirthTime
+    ? preparePlacement(
         "ascendant",
         "Rising",
         calculated.angles?.ascendant
-    );
+    )
+    : null;
 
 
     // 6. PLANETARY PLACEMENTS
@@ -230,11 +232,9 @@ const localBirthTime =
 
     return {
 
-        bigThree: [
-            sun,
-            moon,
-            rising
-        ],
+        bigThree: hasBirthTime
+    ? [sun, moon, rising]
+    : [sun, moon],
 
         planetary: planetary,
 
@@ -244,7 +244,9 @@ const localBirthTime =
 
             date: birthDate,
 
-            time: birthTime,
+            time: birthTime || null,
+
+            hasBirthTime: hasBirthTime,
 
             location: location.name,
 
@@ -258,15 +260,17 @@ const localBirthTime =
 
         calculationDetails: {
 
-            zodiac: "Tropical",
+    zodiac: "Tropical",
 
-            lilith: "Mean Black Moon Lilith",
+    lilith: "Mean Black Moon Lilith",
 
-            library: "Falcon Ephemeris",
+    library: "Falcon Ephemeris",
 
-            libraryVersion: "0.2.1"
+    libraryVersion: "0.2.1",
 
-        }
+    birthTimeKnown: hasBirthTime
+
+}
 
     };
 
