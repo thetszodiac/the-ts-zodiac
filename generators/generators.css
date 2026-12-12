@@ -204,7 +204,7 @@ footer p {
 
 @media (max-width: 760px) {
   .generators-intro {
-    padding: 60px 22px 40px;
+    padding: 20px 22px 40px;
   }
 
   .generator-selector {
