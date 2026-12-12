@@ -106,13 +106,19 @@ h3 {
   letter-spacing: 0.13em;
   text-decoration: none;
   text-transform: uppercase;
-  transition: background 0.3s ease, color 0.3s ease;
+  transition: all 0.35s ease;
 }
 
 .hero-link:hover {
   background: var(--antique-gold);
   color: var(--cosmic-black);
   box-shadow: 0 0 18px rgba(176,141,80,0.25);
+}
+
+.hero-link:active {
+  background: var(--antique-gold);
+  color: var(--cosmic-black);
+  box-shadow: 0 0 22px rgba(212,183,121,0.4);
 }
 
 .hero-link:focus-visible,
@@ -138,17 +144,22 @@ h3 {
   z-index: -1;
   pointer-events: none;
   background-image:
-    radial-gradient(1px 1px at 12% 18%, rgba(212,183,121,0.7), transparent),
-    radial-gradient(1px 1px at 82% 12%, rgba(243,235,217,0.6), transparent),
-    radial-gradient(2px 2px at 65% 38%, rgba(176,141,80,0.5), transparent),
-    radial-gradient(1px 1px at 25% 72%, rgba(243,235,217,0.5), transparent),
-    radial-gradient(1px 1px at 91% 85%, rgba(212,183,121,0.6), transparent);
-  animation: starlight 6s ease-in-out infinite alternate;
+    radial-gradient(2px 2px at 8% 12%, rgba(243,235,217,0.9), transparent),
+    radial-gradient(2px 2px at 22% 38%, rgba(212,183,121,0.8), transparent),
+    radial-gradient(3px 3px at 78% 20%, rgba(243,235,217,0.9), transparent),
+    radial-gradient(2px 2px at 90% 55%, rgba(212,183,121,0.9), transparent),
+    radial-gradient(2px 2px at 45% 75%, rgba(243,235,217,0.8), transparent),
+    radial-gradient(2px 2px at 65% 90%, rgba(212,183,121,0.8), transparent);
+  animation: starlight 3s ease-in-out infinite alternate;
 }
 
 @keyframes starlight {
-  from { opacity: 0.35; }
-  to { opacity: 0.85; }
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 .projects h2 {
@@ -202,7 +213,8 @@ h3 {
 }
 
 .project-card:hover::after,
-.project-card:focus-within::after {
+.project-card:focus-within::after,
+.project-card:active::after {
   opacity: 1;
 }
 
