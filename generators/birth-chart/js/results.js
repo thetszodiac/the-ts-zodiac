@@ -1,3 +1,4 @@
+
 /* =========================================
    THE TS ZODIAC — BIRTH CHART RESULTS
    ========================================= */
@@ -75,7 +76,7 @@ function formatBirthTime(timeString) {
 
 /* 5. DISPLAY A SINGLE PLACEMENT */
 
-function createPlacementRow(placement, showDegrees = true) {
+function createPlacementRow(placement) {
 
     const row = document.createElement("div");
 
@@ -99,17 +100,14 @@ function createPlacementRow(placement, showDegrees = true) {
     sign.textContent = formatSign(placement.sign);
 
 
+    const degree = document.createElement("small");
+
+    degree.textContent = formatDegrees(placement.longitude);
+
+
     value.appendChild(sign);
 
-    if (showDegrees) {
-
-        const degree = document.createElement("small");
-
-        degree.textContent = formatDegrees(placement.longitude);
-
-        value.appendChild(degree);
-
-    }
+    value.appendChild(degree);
 
 
     row.appendChild(name);
@@ -124,7 +122,7 @@ function createPlacementRow(placement, showDegrees = true) {
 
 /* 6. DISPLAY PLACEMENT LISTS */
 
-function renderPlacementList(containerId, placements, showDegrees = true) {
+function renderPlacementList(containerId, placements) {
 
     const container = document.getElementById(containerId);
 
@@ -133,7 +131,7 @@ function renderPlacementList(containerId, placements, showDegrees = true) {
     placements.forEach(placement => {
 
         container.appendChild(
-            createPlacementRow(placement, showDegrees)
+            createPlacementRow(placement)
         );
 
     });
@@ -143,7 +141,7 @@ function renderPlacementList(containerId, placements, showDegrees = true) {
 
 /* 7. POPULATE THE BIG THREE */
 
-function renderBigThree(placements, hasBirthTime) {
+function renderBigThree(placements) {
 
     const elements = {
 
@@ -163,39 +161,6 @@ function renderBigThree(placements, hasBirthTime) {
         }
 
     };
-
-
-    // Show or hide the Rising card
-
-    const risingCard = document
-        .getElementById("risingSign")
-        .closest(".placement-card");
-
-    risingCard.hidden = !hasBirthTime;
-
-
-    placements.forEach(placement => {
-
-        const element = elements[placement.key];
-
-        if (!element) return;
-
-
-        document.getElementById(element.sign).textContent =
-            formatSign(placement.sign);
-
-
-        const degreeElement = document.getElementById(element.degree);
-
-        degreeElement.textContent = hasBirthTime
-            ? formatDegrees(placement.longitude)
-            : "";
-
-        degreeElement.hidden = !hasBirthTime;
-
-    });
-
-}
 
 
     placements.forEach(placement => {
@@ -230,29 +195,15 @@ function renderBirthSummary(details) {
     ).join(", ");
 
 
-    const summaryParts = [
-        formatBirthDate(details.date)
-    ];
-
-    if (details.hasBirthTime) {
-
-        summaryParts.push(formatBirthTime(details.time));
-
-    }
-
-    summaryParts.push(location);
+    const summary = [
+        formatBirthDate(details.date),
+        formatBirthTime(details.time),
+        location
+    ].join(" · ");
 
 
-    let summary = summaryParts.join(" · ");
-
-    if (!details.hasBirthTime) {
-
-        summary += " · Birth time unknown — calculated using a noon reference. Some placements may vary if a planet changed signs during the day.";
-
-    }
-
-
-    document.getElementById("birthSummary").textContent = summary;
+    document.getElementById("birthSummary").textContent =
+        summary;
 
 }
 
@@ -270,27 +221,23 @@ function renderBirthChartResults(chart) {
 
     // Big Three
 
-const hasBirthTime = chart.birthDetails.hasBirthTime;
-
-renderBigThree(chart.bigThree, hasBirthTime);
+    renderBigThree(chart.bigThree);
 
 
     // Planetary placements
 
     renderPlacementList(
-    "planetaryPlacements",
-    chart.planetary,
-    hasBirthTime
-);
+        "planetaryPlacements",
+        chart.planetary
+    );
 
 
     // Additional placements
 
     renderPlacementList(
-    "additionalPlacements",
-    chart.additional,
-    hasBirthTime
-);
+        "additionalPlacements",
+        chart.additional
+    );
 
 
     // Birth details
@@ -317,3 +264,4 @@ document.getElementById("birthPlace").scrollIntoView({
 /* 10. MAKE FUNCTION AVAILABLE TO THE APP */
 
 window.renderBirthChartResults = renderBirthChartResults;
+
