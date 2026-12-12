@@ -60,3 +60,25 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 });
+
+// Reveal the universe when Explore is clicked
+document.addEventListener("DOMContentLoaded", () => {
+  const exploreButton = document.querySelector(".hero-link");
+  const projects = document.querySelector(".projects");
+
+  if (!exploreButton || !projects) return;
+
+  exploreButton.addEventListener("click", (event) => {
+    event.preventDefault();
+
+    projects.classList.add("is-visible");
+
+    projects.scrollIntoView({
+      behavior: window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches ? "auto" : "smooth",
+      block: "start"
+    });
+  });
+});
+
