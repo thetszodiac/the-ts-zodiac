@@ -1,3 +1,4 @@
+
 /* =========================================
    THE TS ZODIAC — MAIN APPLICATION
    ========================================= */
@@ -92,13 +93,13 @@ async function generateBirthChart(event) {
 
     const location = window.birthChartLocation;
 
-    if (!birthDate || !birthPlaceField.value.trim()) {
+    if (!birthDate || !birthTime || !birthPlaceField.value.trim()) {
 
-    formError.textContent =
-        "Please enter your birth date and birthplace.";
+        formError.textContent =
+            "Please complete all your birth details.";
 
-    return;
-}
+        return;
+    }
 
     // Ensure a recognised birthplace has been selected
 
@@ -218,4 +219,3 @@ birthPlaceField.addEventListener("input", clearFormError);
 /* 7. INITIALISE */
 
 console.log("The TS Zodiac Birth Chart Generator is ready.");
-
