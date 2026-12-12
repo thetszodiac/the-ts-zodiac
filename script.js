@@ -19,8 +19,10 @@ document.addEventListener("DOMContentLoaded", () => {
     star.style.top = `${Math.random() * 96 + 2}%`;
   }
 
-  function scheduleTwinkle(star) {
-    const wait = 500 + Math.random() * 5000;
+  function scheduleTwinkle(star, initial = false) {
+    const wait = initial
+      ? Math.random() * 2000
+      : 1800 + Math.random() * 4500;
 
     setTimeout(() => {
       randomPosition(star);
@@ -29,11 +31,16 @@ document.addEventListener("DOMContentLoaded", () => {
         0.12 + Math.random() * 0.28
       ).toFixed(2);
 
-      const visibleTime = 700 + Math.random() * 1600;
+      const visibleTime = 900 + Math.random() * 1800;
 
       setTimeout(() => {
         star.style.opacity = "0";
-        scheduleTwinkle(star);
+
+        // Allow the fade-out to finish before the next appearance
+        setTimeout(() => {
+          scheduleTwinkle(star);
+        }, 1500);
+
       }, visibleTime);
 
     }, wait);
@@ -49,7 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (reducedMotion) {
       star.style.opacity = "0.2";
     } else {
-      scheduleTwinkle(star);
+      scheduleTwinkle(star, true);
     }
   }
 });
