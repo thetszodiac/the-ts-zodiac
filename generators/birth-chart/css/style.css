@@ -1,5 +1,4 @@
 
-
 /* =========================================
    THE TS ZODIAC — BIRTH CHART GENERATOR
    ========================================= */
@@ -14,14 +13,20 @@
     --starlight-ivory: #F3EBD9;
     --muted-gold: #746B57;
 
-    --text-secondary: #BEB6A7;
-    --border: rgba(155, 139, 107, 0.4);
-    --divider: rgba(155, 139, 107, 0.2);
+    --background: var(--cosmic-black);
+    --text: var(--starlight-ivory);
+    --heading: var(--champagne-gold);
+    --secondary: #C0B7A6;
+    --muted: var(--muted-gold);
+    --border: #514936;
+    --card: var(--soft-black);
+    --button: var(--champagne-gold);
+    --divider: #302C24;
+    --outline: #28241D;
 
     --heading-font: 'Cormorant Garamond', serif;
     --body-font: 'DM Sans', sans-serif;
 }
-
 
 /* 2. GENERAL STYLING */
 
@@ -29,17 +34,13 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
     margin: 0;
     padding: 45px 20px;
-    background: var(--cosmic-black);
-    color: var(--starlight-ivory);
+    background: var(--background);
+    color: var(--text);
     font-family: var(--body-font);
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.7;
 }
 
@@ -49,74 +50,70 @@ body {
     margin: 0 auto;
 }
 
-
 /* 3. BRANDING AND HEADER */
 
 .site-header {
     text-align: center;
-    margin-bottom: 50px;
+    margin-bottom: 42px;
 }
 
 .brand {
     margin-bottom: 18px;
     color: var(--antique-gold);
     font-family: var(--body-font);
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.22em;
+    font-size: 12px;
+    letter-spacing: 3px;
     text-transform: uppercase;
 }
 
 h1 {
-    margin: 0 0 16px;
-    color: var(--champagne-gold);
+    margin: 0 0 14px;
+    color: var(--heading);
     font-family: var(--heading-font);
-    font-size: 2.8rem;
+    font-size: 38px;
     font-weight: 500;
-    letter-spacing: 0.04em;
-    line-height: 1.2;
+    letter-spacing: 1px;
 }
 
 .intro {
     max-width: 540px;
     margin: 0 auto;
-    color: var(--text-secondary);
+    color: var(--secondary);
     font-family: var(--body-font);
-    font-size: 0.85rem;
+    font-size: 14px;
     line-height: 1.9;
 }
-
 
 /* 4. BIRTH DETAILS */
 
 .birth-details {
     max-width: 480px;
-    margin: 0 auto 65px;
+    margin: 0 auto 55px;
 }
 
 .section-heading {
-    margin: 0 0 28px;
+    margin: 0 0 25px;
     color: var(--champagne-gold);
     font-family: var(--heading-font);
-    font-size: 1.45rem;
+    font-size: 22px;
     font-weight: 500;
-    letter-spacing: 0.08em;
+    letter-spacing: 1px;
     text-align: center;
 }
 
 .form-group {
     width: 100%;
     min-width: 0;
-    margin-bottom: 24px;
+    margin-bottom: 22px;
 }
 
 .form-group label {
     display: block;
-    margin-bottom: 9px;
-    color: var(--antique-gold);
-    font-size: 0.7rem;
-    font-weight: 500;
-    letter-spacing: 0.12em;
+    margin-bottom: 8px;
+    color: var(--champagne-gold);
+    font-family: var(--body-font);
+    font-size: 11px;
+    letter-spacing: 1px;
     text-transform: uppercase;
 }
 
@@ -128,7 +125,7 @@ h1 {
     min-height: 46px;
     padding: 11px 13px;
     border: 1px solid var(--border);
-    border-radius: 2px;
+    border-radius: 3px;
     background: var(--soft-black);
     color: var(--starlight-ivory);
     font-family: var(--body-font);
@@ -146,20 +143,19 @@ h1 {
 .form-group input:focus {
     outline: none;
     border-color: var(--champagne-gold);
-    box-shadow: 0 0 0 1px rgba(208, 195, 163, 0.2);
+    box-shadow: 0 0 0 1px var(--muted-gold);
 }
 
 .form-group input::placeholder {
-    color: var(--muted-gold);
+    color: #827967;
 }
 
 .field-note {
-    margin: 8px 0 0;
-    color: var(--muted-gold);
-    font-size: 0.72rem;
+    margin: 7px 0 0;
+    color: var(--muted);
+    font-size: 12px;
     font-style: italic;
 }
-
 
 /* 5. LOCATION SUGGESTIONS */
 
@@ -176,52 +172,49 @@ h1 {
 .location-suggestions button {
     display: block;
     width: 100%;
-    padding: 12px;
+    padding: 11px 12px;
     border: 1px solid var(--border);
     border-top: none;
     background: var(--soft-black);
     color: var(--starlight-ivory);
     font-family: var(--body-font);
-    font-size: 0.8rem;
+    font-size: 13px;
     text-align: left;
     cursor: pointer;
-    transition: background 0.2s ease;
 }
 
 .location-suggestions button:hover,
 .location-suggestions button:focus {
-    background: #242019;
-    outline: none;
+    background: #252117;
+    color: var(--champagne-gold);
 }
-
 
 /* 6. GENERATE BUTTON */
 
 .generate-wrapper {
     position: relative;
     width: fit-content;
-    margin: 35px auto 15px;
+    margin: 32px auto 15px;
 }
 
 .generate {
     display: block;
     padding: 12px 30px;
     border: 1px solid var(--antique-gold);
-    border-radius: 2px;
+    border-radius: 3px;
     background: transparent;
     color: var(--champagne-gold);
     font-family: var(--body-font);
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.12em;
+    font-size: 12px;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
     cursor: pointer;
     transition: all 0.25s ease;
 }
 
 .generate:hover {
-    border-color: var(--champagne-gold);
-    background: rgba(208, 195, 163, 0.1);
+    background: var(--champagne-gold);
+    color: var(--cosmic-black);
 }
 
 .generate:focus-visible {
@@ -237,16 +230,15 @@ h1 {
 .form-error {
     min-height: 18px;
     margin: 12px 0 0;
-    color: #C58D82;
-    font-size: 0.8rem;
+    color: #C58E83;
+    font-size: 13px;
     text-align: center;
 }
-
 
 /* 7. RESULTS */
 
 .results {
-    margin-top: 60px;
+    margin-top: 55px;
     animation: cardAppear 0.6s ease-out;
 }
 
@@ -255,58 +247,55 @@ h1 {
 }
 
 .results-header {
-    margin-bottom: 42px;
+    margin-bottom: 35px;
     text-align: center;
 }
 
 .results-header h2 {
-    margin: 0 0 10px;
+    margin: 0 0 8px;
     color: var(--champagne-gold);
     font-family: var(--heading-font);
-    font-size: 2rem;
+    font-size: 30px;
     font-weight: 500;
-    letter-spacing: 0.06em;
+    letter-spacing: 1px;
 }
 
 .birth-summary {
     margin: 0;
-    color: var(--muted-gold);
-    font-size: 0.72rem;
-    letter-spacing: 0.04em;
-    line-height: 1.8;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.4px;
 }
-
 
 /* 8. RESULTS SECTION HEADINGS */
 
 .results-heading {
-    margin: 0 0 24px;
-    color: var(--antique-gold);
+    margin: 0 0 22px;
+    color: var(--champagne-gold);
     font-family: var(--heading-font);
-    font-size: 1.45rem;
+    font-size: 23px;
     font-weight: 500;
-    letter-spacing: 0.08em;
+    letter-spacing: 1px;
     text-align: center;
 }
-
 
 /* 9. BIG THREE */
 
 .big-three-section {
-    margin-bottom: 50px;
+    margin-bottom: 45px;
 }
 
 .big-three-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
+    gap: 13px;
 }
 
 .placement-card {
     padding: 24px 10px;
     border: 1px solid var(--border);
-    outline: 1px solid rgba(155, 139, 107, 0.12);
-    outline-offset: 4px;
+    outline: 1px solid var(--outline);
+    outline-offset: 3px;
     background: var(--soft-black);
     text-align: center;
 }
@@ -315,9 +304,9 @@ h1 {
     margin: 0 0 12px;
     color: var(--antique-gold);
     font-family: var(--body-font);
-    font-size: 0.68rem;
+    font-size: 10px;
     font-weight: 500;
-    letter-spacing: 0.14em;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
 }
 
@@ -325,29 +314,28 @@ h1 {
     margin: 0;
     color: var(--champagne-gold);
     font-family: var(--heading-font);
-    font-size: 1.5rem;
+    font-size: 24px;
 }
 
 .placement-degree {
-    margin: 6px 0 0;
-    color: var(--text-secondary);
-    font-size: 0.75rem;
+    margin: 5px 0 0;
+    color: var(--secondary);
+    font-size: 12px;
 }
-
 
 /* 10. PLANETARY PLACEMENTS */
 
 .planetary-section,
 .additional-section {
-    margin-bottom: 48px;
+    margin-bottom: 42px;
 }
 
 .placement-list {
-    padding: 0 16px;
-    border: 1px solid var(--border);
-    outline: 1px solid rgba(155, 139, 107, 0.12);
-    outline-offset: 4px;
+    padding: 0 14px;
     background: var(--soft-black);
+    border: 1px solid var(--border);
+    outline: 1px solid var(--outline);
+    outline-offset: 3px;
 }
 
 .placement-row {
@@ -364,13 +352,13 @@ h1 {
 }
 
 .placement-name {
-    color: var(--text-secondary);
-    font-size: 0.8rem;
+    color: var(--secondary);
+    font-size: 13px;
 }
 
 .placement-value {
     color: var(--champagne-gold);
-    font-size: 0.85rem;
+    font-size: 14px;
     text-align: right;
 }
 
@@ -380,16 +368,15 @@ h1 {
 
 .placement-value small {
     display: block;
-    margin-top: 3px;
-    color: var(--muted-gold);
-    font-size: 0.7rem;
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 11px;
 }
-
 
 /* 11. RESULTS FOOTER */
 
 .results-footer {
-    margin: 40px 0 55px;
+    margin: 35px 0 50px;
     text-align: center;
 }
 
@@ -399,8 +386,8 @@ h1 {
 
 .new-chart-prompt {
     margin: 35px 0 50px;
-    color: var(--text-secondary);
-    font-size: 0.8rem;
+    color: var(--secondary);
+    font-size: 13px;
     font-style: italic;
     text-align: center;
 }
@@ -414,23 +401,24 @@ h1 {
     font-size: inherit;
     font-style: italic;
     text-decoration: underline;
-    text-decoration-color: var(--antique-gold);
+    text-decoration-color: var(--muted-gold);
     text-underline-offset: 3px;
     cursor: pointer;
 }
 
 .text-link:hover {
     color: var(--starlight-ivory);
+    text-decoration-color: var(--champagne-gold);
 }
-
 
 /* 12. MAIN FOOTER */
 
 .footer {
-    margin-top: 55px;
-    color: var(--muted-gold);
-    font-size: 0.68rem;
-    letter-spacing: 0.05em;
+    margin-top: 50px;
+    color: var(--muted);
+    font-family: var(--body-font);
+    font-size: 11px;
+    letter-spacing: 0.5px;
     line-height: 1.9;
     text-align: center;
 }
@@ -439,7 +427,7 @@ h1 {
 .footer a:visited {
     color: var(--champagne-gold);
     text-decoration: none;
-    border-bottom: 1px solid var(--antique-gold);
+    border-bottom: 1px solid var(--muted-gold);
 }
 
 .footer a:hover,
@@ -447,7 +435,6 @@ h1 {
     color: var(--starlight-ivory);
     border-bottom-color: var(--champagne-gold);
 }
-
 
 /* 13. ANIMATIONS */
 
@@ -468,7 +455,7 @@ h1 {
     pointer-events: none;
     color: var(--champagne-gold);
     font-family: var(--heading-font);
-    font-size: 16px;
+    font-size: 18px;
     opacity: 0;
     animation: sparkleButton 1.2s ease-out forwards;
 }
@@ -490,7 +477,6 @@ h1 {
     }
 }
 
-
 /* 14. MOBILE RESPONSIVENESS */
 
 @media (max-width: 600px) {
@@ -500,15 +486,15 @@ h1 {
     }
 
     h1 {
-        font-size: 2.2rem;
+        font-size: 32px;
     }
 
     .site-header {
-        margin-bottom: 40px;
+        margin-bottom: 35px;
     }
 
     .intro {
-        font-size: 0.82rem;
+        font-size: 13px;
     }
 
     /* Prevent Safari input zoom */
@@ -528,15 +514,15 @@ h1 {
     }
 
     .placement-card h4 {
-        font-size: 0.65rem;
+        font-size: 10px;
     }
 
     .placement-sign {
-        font-size: 1.25rem;
+        font-size: 20px;
     }
 
     .placement-degree {
-        font-size: 0.72rem;
+        font-size: 12px;
     }
 
     /* Planetary placements */
@@ -551,45 +537,26 @@ h1 {
 
     .placement-name,
     .placement-value {
-        font-size: 0.78rem;
+        font-size: 13px;
     }
 
     .placement-value small {
-        font-size: 0.68rem;
+        font-size: 11px;
     }
 
     /* Results headings */
 
     .results-heading {
-        font-size: 1.3rem;
+        font-size: 21px;
     }
 
     .results-header h2 {
-        font-size: 1.8rem;
+        font-size: 27px;
     }
-
 }
-
 
 /* 15. BIRTHPLACE SCROLL POSITION */
 
 #birthPlace {
     scroll-margin-top: 20px;
-}
-
-
-/* 16. REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-    }
 }
