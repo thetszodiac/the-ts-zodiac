@@ -26,6 +26,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 120px;
 }
 
 body {
@@ -33,6 +34,22 @@ body {
   color: var(--starlight-ivory);
   font-family: var(--body-font);
   line-height: 1.7;
+}
+
+/* STICKY SITE HEADER */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #000000;
+}
+
+.hero-banner {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 /* HERO */
@@ -45,14 +62,6 @@ body {
   justify-content: center;
   padding: 40px 24px 90px;
   text-align: center;
-}
-
-.hero-banner {
-  display: block;
-  width: calc(100% + 48px);
-  max-width: none;
-  height: auto;
-  margin: -40px -24px 35px;
 }
 
 .hero-intro {
@@ -137,7 +146,8 @@ h3 {
   border-top: 1px solid rgba(176, 141, 80, 0.25);
 }
 
-/* Random celestial star field */
+/* RANDOM CELESTIAL STAR FIELD */
+
 .star-field {
   position: absolute;
   inset: 0;
@@ -298,11 +308,6 @@ footer p:last-child {
   .hero {
     min-height: auto;
     padding: 35px 18px 75px;
-  }
-
-  .hero-banner {
-    width: calc(100% + 36px);
-    margin: -35px -18px 25px;
   }
 
   .projects {
