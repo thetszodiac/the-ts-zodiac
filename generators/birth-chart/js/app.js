@@ -204,6 +204,7 @@ if (window.parent !== window && window.frameElement) {
     });
 
 }
+}
 
 
 /* 5. EVENT LISTENERS */
