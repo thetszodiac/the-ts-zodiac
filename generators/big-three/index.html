@@ -83,3 +83,58 @@
 
         </div>
 
+
+        <div class="generate-wrapper">
+            <button class="generate" onclick="generateSongs()">
+                generate
+            </button>
+        </div>
+
+        <div id="results">
+
+            <div class="results-card">
+
+                <h2 class="results-heading">
+                    Your Taylor Swift Big Three
+                </h2>
+
+                <div class="result">
+                    <h2 id="sunTitle"></h2>
+                    <div class="song" id="sunSongs"></div>
+                </div>
+
+                <div class="result">
+                    <h2 id="risingTitle"></h2>
+                    <div class="song" id="risingSongs"></div>
+                </div>
+
+                <div class="result">
+                    <h2 id="moonTitle"></h2>
+                    <div class="song" id="moonSongs"></div>
+                </div>
+
+                <div class="card-footer">
+                    ✨ The TS Zodiac ✨
+                    <br>
+                    <a href="https://thetszodiac.tumblr.com/" target="_blank">
+                        Visit us
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="save-wrapper">
+                <button
+                    class="save-card"
+                    id="saveCardButton"
+                    onclick="saveBigThree()"
+                >
+                    save my card ↓
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
