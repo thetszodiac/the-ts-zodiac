@@ -1,1 +1,341 @@
 
+/* =========================================
+   THE TS ZODIAC — BIG THREE GENERATOR
+   ========================================= */
+
+:root {
+    --cosmic-black: #080808;
+    --soft-black: #171717;
+    --antique-gold: #9B8B6B;
+    --champagne-gold: #D0C3A3;
+    --starlight-ivory: #F3EBD9;
+    --muted-gold: #746B57;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 45px 20px;
+    background: var(--cosmic-black);
+    color: var(--starlight-ivory);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+}
+
+.generator {
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+/* Brand */
+
+.brand {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--antique-gold);
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+/* Main title */
+
+h1 {
+    text-align: center;
+    font-size: 27px;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    margin: 0 0 14px;
+    color: var(--champagne-gold);
+}
+
+/* Introduction */
+
+.intro {
+    max-width: 540px;
+    margin: 0 auto 38px;
+    text-align: center;
+    color: var(--muted-gold);
+    font-style: italic;
+    line-height: 1.75;
+}
+
+/* Dropdown section */
+
+.choices {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.choice label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--champagne-gold);
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Dropdowns */
+
+select {
+    width: 100%;
+    padding: 10px 11px;
+    border: 1px solid var(--muted-gold);
+    border-radius: 2px;
+    background: var(--soft-black);
+    color: var(--starlight-ivory);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+select:focus {
+    outline: none;
+    border-color: var(--champagne-gold);
+}
+
+/* Generate button wrapper */
+
+.generate-wrapper {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto 42px;
+}
+
+/* Generate button */
+
+.generate {
+    display: block;
+    margin: 0;
+    padding: 11px 25px;
+    border: 1px solid var(--antique-gold);
+    border-radius: 2px;
+    background: transparent;
+    color: var(--champagne-gold);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.generate:hover {
+    background: var(--antique-gold);
+    color: var(--cosmic-black);
+}
+
+/* Sparkles around generate button */
+
+.sparkle {
+    position: absolute;
+    pointer-events: none;
+    color: var(--champagne-gold);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    opacity: 0;
+    animation: sparkleButton 1.2s ease-out forwards;
+}
+
+@keyframes sparkleButton {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) translateY(4px);
+    }
+    20% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0.7) translateY(-14px);
+    }
+}
+
+/* Results */
+
+#results {
+    display: none;
+}
+
+/* Results card */
+
+.results-card {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 34px 30px 30px;
+    background: var(--soft-black);
+    border: 1px solid var(--antique-gold);
+    outline: 1px solid var(--muted-gold);
+    outline-offset: 5px;
+    text-align: center;
+}
+
+/* Soft card entrance */
+
+.results-card.show {
+    animation: cardAppear 0.6s ease-out;
+}
+
+@keyframes cardAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Results card title */
+
+.results-heading {
+    margin: 0 0 28px;
+    color: var(--champagne-gold);
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* Individual result */
+
+.result {
+    padding: 20px 0;
+    border-top: 1px solid var(--muted-gold);
+}
+
+.result:last-of-type {
+    border-bottom: 1px solid var(--muted-gold);
+}
+
+.result h2 {
+    margin: 0 0 9px;
+    color: var(--antique-gold);
+    font-size: 12px;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.song {
+    color: var(--starlight-ivory);
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Card footer */
+
+.card-footer {
+    margin-top: 25px;
+    color: var(--muted-gold);
+    font-size: 11px;
+    letter-spacing: 0.8px;
+}
+
+.card-footer a {
+    color: var(--antique-gold);
+    text-decoration: none;
+    border-bottom: 1px solid var(--muted-gold);
+}
+
+.card-footer a:hover {
+    color: var(--champagne-gold);
+}
+
+/* Save card button */
+
+.save-wrapper {
+    text-align: center;
+    margin: 30px auto 0;
+}
+
+.save-card {
+    padding: 10px 23px;
+    border: 1px solid var(--muted-gold);
+    border-radius: 2px;
+    background: transparent;
+    color: var(--champagne-gold);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 13px;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.save-card:hover {
+    background: var(--antique-gold);
+    color: var(--cosmic-black);
+}
+
+.save-card:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* Main footer */
+
+.footer {
+    text-align: center;
+    color: var(--muted-gold);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin-top: 35px;
+}
+
+.footer a {
+    color: var(--antique-gold);
+    text-decoration: none;
+    border-bottom: 1px solid var(--muted-gold);
+}
+
+.footer a:hover {
+    color: var(--champagne-gold);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    body {
+        padding: 32px 18px;
+    }
+
+    .choices {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .intro {
+        margin-bottom: 30px;
+    }
+
+    .generate-wrapper {
+        margin-bottom: 38px;
+    }
+
+    .results-card {
+        padding: 30px 22px 26px;
+    }
+
+    .results-heading {
+        font-size: 16px;
+    }
+
+    .song {
+        font-size: 16px;
+    }
+}
+
