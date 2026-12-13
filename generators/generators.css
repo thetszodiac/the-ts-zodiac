@@ -98,7 +98,7 @@ body {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
   width: min(1100px, calc(100% - 48px));
-  margin: 0 auto;
+  margin: 0 auto 60px;
 }
 
 .generator-button {
@@ -208,10 +208,11 @@ footer p {
   }
 
   .generator-selector {
-    grid-template-columns: 1fr;
-    gap: 14px;
-    width: calc(100% - 40px);
-  }
+  grid-template-columns: 1fr;
+  gap: 14px;
+  width: calc(100% - 40px);
+  margin: 0 auto 45px;
+}
 
   .generator-button {
     min-height: 115px;
