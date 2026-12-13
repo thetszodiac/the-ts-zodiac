@@ -225,3 +225,7 @@ async function saveBigThree() {
 
 }
 
+// Make functions available to the HTML buttons
+window.generateSongs = generateSongs;
+window.saveBigThree = saveBigThree;
+
