@@ -39,9 +39,49 @@ document.addEventListener("DOMContentLoaded", () => {
       frame.loading = "lazy";
 
       frame.style.width = "100%";
-      frame.style.minHeight = "900px";
+      frame.style.height = "900px";
       frame.style.border = "0";
       frame.style.display = "block";
+      frame.style.overflow = "hidden";
+
+      // Automatically resize the iframe to fit its content
+      frame.addEventListener("load", () => {
+
+        const iframeDocument = frame.contentDocument;
+
+        if (!iframeDocument) return;
+
+        const resizeFrame = () => {
+          const height = Math.max(
+            iframeDocument.documentElement.scrollHeight,
+            iframeDocument.body.scrollHeight
+          );
+
+          frame.style.height = `${height}px`;
+        };
+
+        // Set the initial height
+        resizeFrame();
+
+        // Watch for changes to the content
+        const observer = new ResizeObserver(resizeFrame);
+
+        observer.observe(iframeDocument.documentElement);
+        observer.observe(iframeDocument.body);
+
+        // Also watch for dynamically added chart results
+        const mutationObserver = new MutationObserver(resizeFrame);
+
+        mutationObserver.observe(iframeDocument.body, {
+          childList: true,
+          subtree: true,
+          attributes: true
+        });
+
+        // Recheck after fonts and images finish loading
+        iframeDocument.fonts.ready.then(resizeFrame);
+
+      });
 
       display.appendChild(frame);
 
@@ -58,4 +98,3 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
 });
-
