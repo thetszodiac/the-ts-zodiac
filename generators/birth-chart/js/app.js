@@ -183,12 +183,26 @@ function resetBirthChart() {
 
     resultsSection.hidden = true;
 
-    // Return to the form
+    // Return to the form inside the iframe
 
-    window.scrollTo({
-        top: 0,
+window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+});
+
+// Scroll the main Generators page to the iframe
+
+if (window.parent !== window && window.frameElement) {
+
+    const iframeTop =
+        window.frameElement.getBoundingClientRect().top +
+        window.parent.scrollY;
+
+    window.parent.scrollTo({
+        top: iframeTop,
         behavior: "smooth"
     });
+
 }
 
 
