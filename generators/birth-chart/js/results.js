@@ -247,9 +247,16 @@ function renderBirthChartResults(chart) {
 
     // Reveal results
 
-    const results = document.getElementById("results");
+const results = document.getElementById("results");
 
-    results.hidden = false;
+results.hidden = false;
+
+// Gently bring the results into view
+
+results.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+});
 
 }
 
