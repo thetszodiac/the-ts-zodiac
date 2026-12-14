@@ -3,16 +3,10 @@
    THE TS ZODIAC — BIG THREE GENERATOR
    ========================================= */
 
-/* 1. BRAND COLOURS AND TYPOGRAPHY */
+
+/* 1. SHARED BRAND REFERENCES */
 
 :root {
-    --cosmic-black: #080808;
-    --soft-black: #171717;
-    --antique-gold: #9B8B6B;
-    --champagne-gold: #D0C3A3;
-    --starlight-ivory: #F3EBD9;
-    --muted-gold: #746B57;
-
     --background: var(--cosmic-black);
     --text: var(--starlight-ivory);
     --heading: var(--champagne-gold);
@@ -22,10 +16,8 @@
     --card: var(--soft-black);
     --divider: #302C24;
     --outline: #28241D;
-
-    --heading-font: 'Cormorant Garamond', serif;
-    --body-font: 'DM Sans', sans-serif;
 }
+
 
 /* 2. GENERAL STYLING */
 
