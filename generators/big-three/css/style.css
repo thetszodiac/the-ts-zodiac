@@ -238,11 +238,11 @@ select:focus {
 
 .results-heading {
     margin: 0 0 28px;
-    color: var(--champagne-gold);
+    color: var(--muted-gold);
     font-family: var(--heading-font);
-    font-size: 25px;
-    font-weight: 500;
-    letter-spacing: 1px;
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
 }
 
