@@ -196,18 +196,20 @@ select:focus {
 
 /* Results card */
 
+
 .results-card {
     position: relative;
     width: 100%;
     max-width: 500px;
     margin: 0 auto;
-    padding: 34px 30px 30px;
+    padding: 28px 30px 24px;
     background: var(--soft-black);
     border: 1px solid var(--border);
     outline: 1px solid var(--outline);
     outline-offset: 5px;
     text-align: center;
 }
+
 
 /* Card entrance animation */
 
