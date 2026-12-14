@@ -7,7 +7,7 @@
 /* 1. SHARED BRAND REFERENCES */
 
 :root {
-    --background: #000000;
+    --background: var(--cosmic-black);
     --text: var(--starlight-ivory);
     --heading: var(--champagne-gold);
     --secondary: #C0B7A6;
