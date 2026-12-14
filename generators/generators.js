@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
       frame.loading = "lazy";
 
       frame.style.width = "100%";
-      frame.style.height = "900px";
+      frame.style.height = "650px";
       frame.style.border = "0";
       frame.style.backgroundColor = "#000000";
       frame.style.display = "block";
