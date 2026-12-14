@@ -56,7 +56,7 @@ html {
 
 body {
   margin: 0;
-  background: var(--cosmic-black);
+  background: #000000;
   color: var(--starlight-ivory);
   font-family: var(--body-font);
   line-height: 1.7;
