@@ -232,7 +232,7 @@ select:focus {
 /* Results heading */
 
 .results-heading {
-    margin: 0 0 28px;
+    margin: 0 0 20px;
     color: var(--muted-gold);
     font-family: var(--heading-font);
     font-size: var(--font-section-title);
@@ -244,7 +244,7 @@ select:focus {
 /* Individual results */
 
 .result {
-    padding: 20px 0;
+    padding: 15px 0;
     border-top: 1px solid var(--divider);
 }
 
@@ -273,7 +273,7 @@ select:focus {
 /* 9. CARD FOOTER */
 
 .card-footer {
-    margin-top: 25px;
+    margin-top: 20px;
     color: var(--muted);
     font-family: var(--body-font);
     font-size: 11px;
@@ -295,7 +295,7 @@ select:focus {
 
 .save-wrapper {
     text-align: center;
-    margin: 30px auto 0;
+    margin: 28px auto 0;
 }
 
 .save-card {
@@ -350,8 +350,8 @@ select:focus {
     }
 
     .results-card {
-        padding: 30px 22px 26px;
-    }
+    padding: 24px 22px 20px;
+}
 
     .results-heading {
         font-size: 23px;
@@ -360,4 +360,19 @@ select:focus {
     .song {
         font-size: 21px;
     }
+}
+
+/* 12. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
 }
