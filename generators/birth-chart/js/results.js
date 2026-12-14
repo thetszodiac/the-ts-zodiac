@@ -251,13 +251,6 @@ function renderBirthChartResults(chart) {
 
     results.hidden = false;
 
-   // Gently scroll to the birthplace field
-
-document.getElementById("birthPlace").scrollIntoView({
-    behavior: "smooth",
-    block: "start"
-});
-
 }
 
 
