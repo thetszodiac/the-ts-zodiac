@@ -3,16 +3,9 @@
    THE TS ZODIAC — BIRTH CHART GENERATOR
    ========================================= */
 
-/* 1. BRAND COLOURS */
+/* 1. SHARED BRAND REFERENCES */
 
 :root {
-    --cosmic-black: #080808;
-    --soft-black: #171717;
-    --antique-gold: #9B8B6B;
-    --champagne-gold: #D0C3A3;
-    --starlight-ivory: #F3EBD9;
-    --muted-gold: #746B57;
-
     --background: var(--cosmic-black);
     --text: var(--starlight-ivory);
     --heading: var(--champagne-gold);
@@ -23,9 +16,6 @@
     --button: var(--champagne-gold);
     --divider: #302C24;
     --outline: #28241D;
-
-    --heading-font: 'Cormorant Garamond', serif;
-    --body-font: 'DM Sans', sans-serif;
 }
 
 /* 2. GENERAL STYLING */
@@ -70,7 +60,7 @@ h1 {
     margin: 0 0 14px;
     color: var(--heading);
     font-family: var(--heading-font);
-    font-size: 38px;
+    font-size: var(--font-page-title);
     font-weight: 500;
     letter-spacing: 1px;
 }
@@ -80,7 +70,7 @@ h1 {
     margin: 0 auto;
     color: var(--secondary);
     font-family: var(--body-font);
-    font-size: 14px;
+    font-size: var(--font-body);
     line-height: 1.9;
 }
 
@@ -95,7 +85,7 @@ h1 {
     margin: 0 0 25px;
     color: var(--champagne-gold);
     font-family: var(--heading-font);
-    font-size: 22px;
+    font-size: var(--font-section-title);
     font-weight: 500;
     letter-spacing: 1px;
     text-align: center;
@@ -112,7 +102,7 @@ h1 {
     margin-bottom: 8px;
     color: var(--champagne-gold);
     font-family: var(--body-font);
-    font-size: 11px;
+    font-size: var(--font-label);
     letter-spacing: 1px;
     text-transform: uppercase;
 }
@@ -129,7 +119,7 @@ h1 {
     background: var(--soft-black);
     color: var(--starlight-ivory);
     font-family: var(--body-font);
-    font-size: 14px;
+    font-size: var(--font-body);
     box-sizing: border-box;
     color-scheme: dark;
 }
@@ -205,7 +195,7 @@ h1 {
     background: transparent;
     color: var(--champagne-gold);
     font-family: var(--body-font);
-    font-size: 12px;
+    font-size: var(--font-small);
     letter-spacing: 1.5px;
     text-transform: uppercase;
     cursor: pointer;
@@ -273,7 +263,7 @@ h1 {
     margin: 0 0 22px;
     color: var(--champagne-gold);
     font-family: var(--heading-font);
-    font-size: 23px;
+    font-size: var(--font-section-title);
     font-weight: 500;
     letter-spacing: 1px;
     text-align: center;
