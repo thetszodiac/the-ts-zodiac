@@ -85,6 +85,10 @@ async function saveBigThree() {
     const card = document.querySelector(".results-card");
     const button = document.getElementById("saveCardButton");
 
+    const songFontSize = window.getComputedStyle(
+    card.querySelector(".song")
+).fontSize;
+    
     const sun = document.getElementById("sun").value;
     const rising = document.getElementById("rising").value;
     const moon = document.getElementById("moon").value;
