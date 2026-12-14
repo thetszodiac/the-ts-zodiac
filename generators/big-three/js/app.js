@@ -112,6 +112,11 @@ async function saveBigThree() {
                 const clonedCard =
                     clonedDocument.querySelector(".results-card");
 
+    // Keep the saved card at a consistent width
+    clonedCard.style.width = "500px";
+    clonedCard.style.maxWidth = "500px";
+    clonedCard.style.boxSizing = "border-box";
+               
                 // Ensure the saved card uses the new TS Zodiac palette
                 clonedCard.style.backgroundColor = "#171717";
                 clonedCard.style.color = "#F3EBD9";
