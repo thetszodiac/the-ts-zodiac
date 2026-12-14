@@ -1,9 +1,15 @@
 
+
 /* =========================================
    THE TS ZODIAC — GENERATORS
    ========================================= */
 
+/* LOAD BRAND FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+/* SHARED BRAND AND TYPOGRAPHY TOKENS */
 :root {
+  /* Brand colours */
   --cosmic-black: #080808;
   --soft-black: #171717;
   --antique-gold: #9B8B6B;
@@ -11,9 +17,25 @@
   --starlight-ivory: #F3EBD9;
   --muted-gold: #746B57;
 
+  /* Font families */
   --heading-font: 'Cormorant Garamond', serif;
   --body-font: 'DM Sans', sans-serif;
+
+  /* Typography scale */
+  --font-page-title: 2.375rem;
+  --font-section-title: 1.4375rem;
+  --font-card-title: 1.35rem;
+  --font-body: 0.875rem;
+  --font-small: 0.75rem;
+  --font-label: 0.6875rem;
+
+  /* Shared text colours */
+  --text-primary: var(--starlight-ivory);
+  --text-secondary: #BEB6A7;
+  --text-heading: var(--champagne-gold);
+  --text-accent: var(--antique-gold);
 }
+
 
 /* =========================================
    GLOBAL STYLES
