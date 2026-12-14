@@ -540,9 +540,3 @@ h1 {
         font-size: 21px;
     }
 }
-
-/* 15. RESULTS SCROLL POSITION */
-
-#results {
-    scroll-margin-top: 25px;
-}
