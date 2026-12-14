@@ -41,6 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
       frame.style.width = "100%";
       frame.style.height = "900px";
       frame.style.border = "0";
+      frame.style.backgroundColor = "#000000";
       frame.style.display = "block";
       frame.style.overflow = "hidden";
 
