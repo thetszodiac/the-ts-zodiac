@@ -541,8 +541,8 @@ h1 {
     }
 }
 
-/* 15. BIRTHPLACE SCROLL POSITION */
+/* 15. RESULTS SCROLL POSITION */
 
-#birthPlace {
-    scroll-margin-top: 20px;
+#results {
+    scroll-margin-top: 25px;
 }
