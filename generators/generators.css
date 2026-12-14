@@ -278,3 +278,37 @@ footer p {
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* HOME NAVIGATION */
+
+.home-nav {
+  padding: 18px 36px 0;
+  text-align: left;
+}
+
+.home-nav a {
+  color: var(--muted-gold);
+  font-family: var(--body-font);
+  font-size: var(--font-label);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.home-nav a:hover {
+  color: var(--champagne-gold);
+}
+
+.home-nav a:focus-visible {
+  outline: 1px solid var(--champagne-gold);
+  outline-offset: 5px;
+}
+
+@media (max-width: 760px) {
+  .home-nav {
+    padding: 18px 24px 0;
+  }
+}
