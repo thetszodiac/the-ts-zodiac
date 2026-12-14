@@ -1,1 +1,114 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The TS Zodiac | Surprise Song Oracle</title>
+
+    <link rel="stylesheet" href="../generators.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="generator">
+
+        <h1>The Surprise Song Oracle</h1>
+
+        <p class="intro">
+            Enter your Sun and Moon signs to discover your cosmic Eras Tour
+            surprise song mashup, plus a gently devastating astrological roast.
+            (This is intended strictly for fun and minor emotional trauma -
+            no personal favourite mashups were harmed in the making of this generator.)
+        </p>
+
+        <div class="choices">
+
+            <div class="choice">
+                <label for="sunSign">Sun Sign</label>
+                <select id="sunSign">
+                    <option value="">Select your Sun sign</option>
+                    <option value="Aries">Aries</option>
+                    <option value="Taurus">Taurus</option>
+                    <option value="Gemini">Gemini</option>
+                    <option value="Cancer">Cancer</option>
+                    <option value="Leo">Leo</option>
+                    <option value="Virgo">Virgo</option>
+                    <option value="Libra">Libra</option>
+                    <option value="Scorpio">Scorpio</option>
+                    <option value="Sagittarius">Sagittarius</option>
+                    <option value="Capricorn">Capricorn</option>
+                    <option value="Aquarius">Aquarius</option>
+                    <option value="Pisces">Pisces</option>
+                </select>
+            </div>
+
+            <div class="choice">
+                <label for="moonSign">Moon Sign</label>
+                <select id="moonSign">
+                    <option value="">Select your Moon sign</option>
+                    <option value="Aries">Aries</option>
+                    <option value="Taurus">Taurus</option>
+                    <option value="Gemini">Gemini</option>
+                    <option value="Cancer">Cancer</option>
+                    <option value="Leo">Leo</option>
+                    <option value="Virgo">Virgo</option>
+                    <option value="Libra">Libra</option>
+                    <option value="Scorpio">Scorpio</option>
+                    <option value="Sagittarius">Sagittarius</option>
+                    <option value="Capricorn">Capricorn</option>
+                    <option value="Aquarius">Aquarius</option>
+                    <option value="Pisces">Pisces</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="generate-wrapper">
+            <button class="generate" onclick="generateMashup()">
+                generate
+            </button>
+        </div>
+
+        <div id="results">
+
+            <div class="results-card">
+
+                <h2 class="results-heading">
+                    My Surprise Song Mashup
+                </h2>
+
+                <div class="result">
+                    <h2 id="combinationTitle"></h2>
+                    <div class="song" id="mashupResult"></div>
+                    <div class="description" id="mashupDescription"></div>
+                </div>
+
+                <div class="card-footer">
+                    © The TS Zodiac
+                </div>
+
+            </div>
+
+            <div class="save-wrapper">
+                <button
+                    class="save-card"
+                    id="saveCardButton"
+                    onclick="saveCard()"
+                >
+                    save my card ↓
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="js/script.js" defer></script>
+
+</body>
+</html>
+
