@@ -1,13 +1,17 @@
 
-
 /* =========================================
    THE TS ZODIAC — GENERATORS
    ========================================= */
 
 /* LOAD BRAND FONTS */
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap');
 
-/* SHARED BRAND AND TYPOGRAPHY TOKENS */
+
+/* =========================================
+   SHARED BRAND AND TYPOGRAPHY TOKENS
+   ========================================= */
+
 :root {
   /* Brand colours */
   --cosmic-black: #080808;
@@ -52,11 +56,12 @@ html {
 
 body {
   margin: 0;
-  background: #000000;
+  background: var(--cosmic-black);
   color: var(--starlight-ivory);
   font-family: var(--body-font);
   line-height: 1.7;
 }
+
 
 /* =========================================
    SITE HEADER
@@ -64,7 +69,7 @@ body {
 
 .site-header {
   width: 100%;
-  background: #000000;
+  background: var(--cosmic-black);
 }
 
 .hero-banner {
@@ -73,6 +78,7 @@ body {
   height: auto;
   object-fit: contain;
 }
+
 
 /* =========================================
    PAGE INTRODUCTION
@@ -88,7 +94,7 @@ body {
 .eyebrow {
   margin: 0 0 12px;
   color: var(--antique-gold);
-  font-size: 0.7rem;
+  font-size: var(--font-label);
   font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -106,10 +112,11 @@ body {
 .intro-copy {
   max-width: 620px;
   margin: 0 auto;
-  color: #BEB6A7;
-  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-size: var(--font-body);
   line-height: 1.9;
 }
+
 
 /* =========================================
    GENERATOR SELECTOR
@@ -167,17 +174,18 @@ body {
   margin-bottom: 8px;
   color: var(--muted-gold);
   font-family: var(--heading-font);
-  font-size: 1.35rem;
+  font-size: var(--font-card-title);
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
 .button-description {
-  color: #BEB6A7;
-  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-size: var(--font-small);
   line-height: 1.5;
 }
+
 
 /* =========================================
    GENERATOR DISPLAY AREA
@@ -199,9 +207,10 @@ body {
   padding: 40px 20px;
   color: var(--muted-gold);
   font-family: var(--heading-font);
-  font-size: 1.3rem;
+  font-size: var(--font-card-title);
   text-align: center;
 }
+
 
 /* =========================================
    FOOTER
@@ -211,7 +220,7 @@ footer {
   padding: 35px 20px;
   border-top: 1px solid rgba(155, 139, 107, 0.25);
   color: var(--muted-gold);
-  font-size: 0.7rem;
+  font-size: var(--font-label);
   line-height: 1.8;
   text-align: center;
 }
@@ -220,21 +229,23 @@ footer p {
   margin: 5px 0;
 }
 
+
 /* =========================================
    RESPONSIVE DESIGN
    ========================================= */
 
 @media (max-width: 760px) {
+
   .generators-intro {
     padding: 20px 22px 40px;
   }
 
   .generator-selector {
-  grid-template-columns: 1fr;
-  gap: 14px;
-  width: calc(100% - 40px);
-  margin: 0 auto 45px;
-}
+    grid-template-columns: 1fr;
+    gap: 14px;
+    width: calc(100% - 40px);
+    margin: 0 auto 45px;
+  }
 
   .generator-button {
     min-height: 115px;
@@ -248,11 +259,13 @@ footer p {
   }
 }
 
+
 /* =========================================
    REDUCED MOTION
    ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
   html {
     scroll-behavior: auto;
   }
@@ -265,4 +278,3 @@ footer p {
     animation-iteration-count: 1 !important;
   }
 }
-
