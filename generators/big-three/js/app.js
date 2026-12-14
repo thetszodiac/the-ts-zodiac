@@ -138,8 +138,9 @@ async function saveBigThree() {
                 });
 
                 clonedCard.querySelectorAll(".song").forEach((song) => {
-                    song.style.color = "#F3EBD9";
-                });
+    song.style.color = "#F3EBD9";
+    song.style.fontSize = songFontSize;
+});
 
                 clonedCard.querySelector(".card-footer").style.color =
                     "#746B57";
