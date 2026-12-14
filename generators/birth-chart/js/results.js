@@ -251,13 +251,6 @@ const results = document.getElementById("results");
 
 results.hidden = false;
 
-// Gently bring the results into view
-
-results.scrollIntoView({
-    behavior: "smooth",
-    block: "start"
-});
-
 }
 
 
