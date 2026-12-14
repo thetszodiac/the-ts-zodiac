@@ -54,12 +54,13 @@ body {
 }
 
 h1 {
-    margin: 0 0 14px;
-    color: var(--heading);
+    margin: 0 0 20px;
+    color: var(--muted-gold);
     font-family: var(--heading-font);
-    font-size: var(--font-page-title);
-    font-weight: 500;
-    letter-spacing: 1px;
+    font-size: var(--font-card-title);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
     text-align: center;
 }
 
