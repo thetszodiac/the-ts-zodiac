@@ -324,11 +324,12 @@ footer p {
 /* Page heading */
 
 .page-heading {
-  color: var(--champagne-gold);
+  color: var(--muted-gold);
   font-family: 'Cormorant Garamond', serif;
   font-size: 38px;
   font-weight: 500;
   letter-spacing: 3px;
+  line-height: 1.2;
   text-align: center;
   margin: 0 0 22px;
 }
