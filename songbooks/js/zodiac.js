@@ -238,6 +238,15 @@ function showZodiac(sign) {
 
     results.appendChild(article);
 
+// Back to top link
+
+const backToTop = document.createElement("a");
+backToTop.className = "songbook-back-top";
+backToTop.href = "#top";
+backToTop.textContent = "Back to top ↑";
+
+results.appendChild(backToTop);
+
   });
 
   // Reveal results
