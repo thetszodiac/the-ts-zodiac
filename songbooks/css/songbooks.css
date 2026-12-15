@@ -445,6 +445,24 @@ footer p {
   margin-bottom: 0;
 }
 
+.songbook-back-top {
+  display: block;
+  width: fit-content;
+  margin: 0 0 22px auto;
+  color: var(--muted-gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.songbook-back-top:hover {
+  color: var(--champagne-gold);
+}
+
 /* Mobile */
 
 @media (max-width: 600px) {
