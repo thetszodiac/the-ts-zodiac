@@ -407,7 +407,17 @@ footer p {
   margin: 35px auto 45px;
 }
 
-/* Individual album entries */
+/* ========================================
+   Individual album entries
+======================================== */
+
+.songbook-entry {
+  padding: 30px 28px;
+  margin-bottom: 22px;
+  background: var(--soft-black);
+  border: 1px solid rgba(155, 139, 107, 0.35);
+  border-radius: 7px;
+}
 
 .songbook-entry .songbook-album {
   text-align: right;
