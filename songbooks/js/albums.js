@@ -137,15 +137,23 @@ function showAlbum(album) {
 
   results.innerHTML = "";
 
-  // Album heading
+// Album heading
 
-  const heading = document.createElement("h2");
-  heading.className = "songbook-zodiac";
-  heading.textContent = album.toUpperCase();
+const heading = document.createElement("h2");
+heading.className = "songbook-zodiac";
+heading.textContent = album.toUpperCase();
 
-  results.appendChild(heading);
+results.appendChild(heading);
 
-  // Divider
+// Album description
+
+const albumDescription = document.createElement("p");
+albumDescription.className = "zodiac-journey";
+albumDescription.textContent = albumProfiles[album].description;
+
+results.appendChild(albumDescription);
+
+// Divider
 
   const divider = document.createElement("div");
   divider.className = "songbook-divider";
