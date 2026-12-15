@@ -117,22 +117,38 @@ main {
 .songbook-choice {
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
+  align-items: center;
   gap: 14px;
   min-height: 190px;
-  padding: 28px 24px;
-  border: 1px solid var(--antique-gold);
-  border-radius: 8px;
-  background: var(--soft-black);
+  padding: 28px 20px;
+  border: 1px solid rgba(155, 139, 107, 0.35);
+  border-radius: 3px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.035),
+    rgba(255, 255, 255, 0.008)
+  );
   color: var(--starlight-ivory);
+  font-family: var(--body-font);
+  text-align: center;
   text-decoration: none;
-  transition: background 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
 }
 
 .songbook-choice:hover {
-  background: #202020;
   border-color: var(--champagne-gold);
+  background: rgba(208, 195, 163, 0.07);
+  transform: translateY(-3px);
+}
+
+.songbook-choice:focus-visible {
+  outline: 2px solid var(--champagne-gold);
+  outline-offset: 4px;
 }
 
 .choice-title {
