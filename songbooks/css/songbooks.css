@@ -1,1 +1,286 @@
 
+/* ========================================
+   THE TS ZODIAC - SONGBOOKS
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --cosmic-black: #080808;
+  --soft-black: #171717;
+  --antique-gold: #9B8B6B;
+  --champagne-gold: #D0C3A3;
+  --starlight-ivory: #F3EBD9;
+  --muted-gold: #746B57;
+}
+
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cosmic-black);
+  color: var(--starlight-ivory);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+main {
+  width: min(100% - 40px, 1000px);
+  margin: 0 auto;
+}
+
+/* ========================================
+   HEADER / BANNER
+======================================== */
+
+.site-header {
+  width: 100%;
+}
+
+.hero-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ========================================
+   HOME NAVIGATION
+======================================== */
+
+.home-nav {
+  width: min(100% - 40px, 1000px);
+  margin: 20px auto 0;
+}
+
+.home-nav a {
+  color: var(--antique-gold);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.home-nav a:hover {
+  color: var(--champagne-gold);
+}
+
+/* ========================================
+   INTRODUCTION
+======================================== */
+
+.songbooks-intro {
+  max-width: 750px;
+  margin: 65px auto 45px;
+  text-align: center;
+}
+
+.intro-copy {
+  color: var(--starlight-ivory);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+/* ========================================
+   SONGBOOK SELECTOR
+======================================== */
+
+.songbook-selector {
+  max-width: 850px;
+  margin: 0 auto 90px;
+  text-align: center;
+}
+
+.selector-heading {
+  color: var(--champagne-gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+}
+
+.songbook-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.songbook-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 190px;
+  padding: 28px 24px;
+  border: 1px solid var(--antique-gold);
+  border-radius: 8px;
+  background: var(--soft-black);
+  color: var(--starlight-ivory);
+  text-decoration: none;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.songbook-choice:hover {
+  background: #202020;
+  border-color: var(--champagne-gold);
+}
+
+.choice-title {
+  color: var(--champagne-gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.choice-description {
+  max-width: 300px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.choice-count {
+  color: var(--antique-gold);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* ========================================
+   SONGBOOK TYPOGRAPHY
+======================================== */
+
+/* Zodiac sign */
+
+.songbook-zodiac {
+  color: var(--champagne-gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+/* Album */
+
+.songbook-album {
+  color: var(--champagne-gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 29px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* Song title */
+
+.songbook-title {
+  color: var(--champagne-gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+/* Lyric */
+
+.songbook-lyric {
+  color: var(--starlight-ivory);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+/* Description */
+
+.songbook-description {
+  color: var(--starlight-ivory);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+/* Second choice */
+
+.songbook-alternative {
+  color: var(--starlight-ivory);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+  padding: 30px 20px;
+  border-top: 1px solid var(--muted-gold);
+  color: var(--antique-gold);
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+  main {
+    width: min(100% - 30px, 1000px);
+  }
+
+  .songbooks-intro {
+    margin-top: 40px;
+    margin-bottom: 35px;
+  }
+
+  .songbook-choices {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .songbook-choice {
+    min-height: 160px;
+  }
+
+  .selector-heading {
+    font-size: 22px;
+  }
+
+  .songbook-zodiac {
+    font-size: 33px;
+  }
+
+  .songbook-album {
+    font-size: 26px;
+  }
+
+  .songbook-title {
+    font-size: 30px;
+  }
+
+}
+
