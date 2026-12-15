@@ -152,7 +152,7 @@ main {
 }
 
 .choice-title {
-  margin-bottom: 8px;
+  margin-bottom: 4px;
   color: var(--muted-gold);
   font-family: 'Cormorant Garamond', serif;
   font-size: 20px;
