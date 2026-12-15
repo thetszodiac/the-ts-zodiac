@@ -284,3 +284,168 @@ footer p {
 
 }
 
+
+/* ========================================
+   ZODIAC SONGBOOK PAGE
+======================================== */
+
+/* Page heading */
+
+.page-heading {
+  color: var(--champagne-gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+/* Zodiac browser */
+
+.zodiac-browser {
+  max-width: 850px;
+  margin: 45px auto 35px;
+  text-align: center;
+}
+
+.zodiac-navigation {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.zodiac-button {
+  padding: 11px 8px;
+  border: 1px solid var(--muted-gold);
+  border-radius: 5px;
+  background: var(--soft-black);
+  color: var(--starlight-ivory);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.zodiac-button:hover {
+  border-color: var(--champagne-gold);
+  color: var(--champagne-gold);
+}
+
+.zodiac-button.active {
+  background: var(--antique-gold);
+  border-color: var(--champagne-gold);
+  color: var(--cosmic-black);
+  font-weight: 700;
+}
+
+/* Zodiac results */
+
+.zodiac-results {
+  max-width: 800px;
+  margin: 55px auto 85px;
+}
+
+.zodiac-results[hidden] {
+  display: none;
+}
+
+.zodiac-archetype {
+  color: var(--antique-gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  font-style: italic;
+  text-align: center;
+  margin: -12px 0 20px;
+}
+
+.zodiac-journey {
+  color: var(--starlight-ivory);
+  font-size: 14px;
+  line-height: 1.9;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 35px;
+}
+
+/* Decorative divider */
+
+.songbook-divider {
+  width: 65px;
+  height: 1px;
+  background: var(--antique-gold);
+  margin: 35px auto 45px;
+}
+
+/* Individual album entries */
+
+.songbook-entry {
+  padding: 30px 28px;
+  margin-bottom: 22px;
+  background: var(--soft-black);
+  border: 1px solid rgba(155, 139, 107, 0.35);
+  border-radius: 7px;
+}
+
+.songbook-entry .songbook-album {
+  text-align: center;
+  margin-top: 0;
+}
+
+.songbook-entry .songbook-title {
+  text-align: center;
+}
+
+.songbook-entry .songbook-lyric {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.songbook-entry .songbook-description {
+  margin-top: 20px;
+}
+
+.songbook-entry .songbook-alternative {
+  margin-top: 18px;
+  margin-bottom: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .page-heading {
+    font-size: 32px;
+  }
+
+  .zodiac-navigation {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .zodiac-button {
+    padding: 10px 5px;
+    font-size: 11px;
+  }
+
+  .zodiac-results {
+    margin-top: 40px;
+  }
+
+  .zodiac-archetype {
+    font-size: 21px;
+  }
+
+  .zodiac-journey {
+    font-size: 13px;
+  }
+
+  .songbook-entry {
+    padding: 24px 18px;
+  }
+
+  .songbook-entry .songbook-title {
+    font-size: 29px;
+  }
+
+}
