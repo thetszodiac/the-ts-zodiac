@@ -64,7 +64,7 @@ window.songbookData = {
       "description": "Ruled by Mars, the planet of war, Aries looks like an obvious match for The Great War - yet the connection runs much deeper than a simple love of conflict. Despite their outward bravado, Aries doesn’t trust easily; when their heart feels threatened, their instinct is to meet that threat with direct confrontation. What makes this track resonate so deeply is its evolved-Aries arc: recognising when the fiercest enemy in the room is yourself, and choosing peace without losing your fire.",
       "secondChoice": "Bejeweled"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "But Daddy I Love Him",
       "lyric": "“I’d rather burn my whole life down than listen to one more second of all this bitching and moaning”",
       "description": "At its core, But Daddy I Love Him is less about recklessness and more about radical personal agency. While Mars rules aggression, it also governs autonomy - and Aries would far rather make their own messy choices and deal with the fallout than let outside opinions dictate their life. Rarely asking for permission and seldom seeking forgiveness, Aries treats unsolicited resistance as an immediate invitation to do it anyway."
@@ -142,7 +142,7 @@ window.songbookData = {
       "description": "Continuing to move past the cliché that Taurus only cares about material luxuries, Sweet Nothing highlights what this sign actually craves: stability, emotional safety, and a sanctuary where they never have to perform to prove their worth. Behind their reputation for stubbornness lies a deeply gentle, sensual nature - they are ruled by Venus, after all. Pairing seamlessly with peace, this track asks the quintessential Taurus question: can they simply exist beside someone as they are and still be loved?",
       "secondChoice": "Maroon"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "Guilty As Sin?",
       "lyric": "“If it’s make believe, why does it feel like a vow we’ll both uphold somehow?”",
       "description": "Guilty As Sin? is dripping with Venusian hedonism. Ruled by the planet of desire, Taurus experiences emotions viscerally and physically - something mirrored in the song’s tactile imagery, which grounds even a daydream in bodily sensation. Just as fitting is the pacing - Taurus is notorious for moving slowly in romance, and this track lingers right in the delicious anticipation before anything actually happens. Quiet yet persistent and deeply sensual, it captures Taurus to perfection."
@@ -220,7 +220,7 @@ window.songbookData = {
       "description": "Few tracks capture the sensation of living inside a mind firing in a million directions at once quite like Hits Different. Packed with some of Taylor’s most linguistically playful turns of phrase, the song mirrors Gemini’s love of witty banter and sharp wordplay. Just as tellingly, Gemini is never shy about poking fun at themselves, reminding everyone they are still in on the joke even when their heart is bruised. Humour has always been Gemini’s sharpest coping mechanism - and Hits Different is easily one of Taylor’s funniest tracks.",
       "secondChoice": "Labyrinth"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "The Tortured Poets Department",
       "lyric": "“Everyone we know understands why it’s meant to be, ‘cause we’re crazy”",
       "description": "Gemini’s deep affinity for banter takes centre stage on the title track of The Tortured Poets Department. Listening to it feels like eavesdropping on two people flirting through rapid-fire conversation for nearly five minutes - there are niche references, inside jokes, and shared obsessions, which are reliably the quickest routes to a Gemini’s heart. Often unfairly stereotyped as two-faced, Gemini is simply endlessly adaptable, possessing a mind agile enough to juggle multiple threads at once. The track pivots between sarcasm, flirting, melancholy, and sincerity at a pace that would give almost any other sign whiplash."
@@ -298,7 +298,7 @@ window.songbookData = {
       "description": "Echoing the scrapbook storytelling of folklore and evermore, Maroon pieces together the aftermath of a romance through vivid, tangible fragments. Anchoring emotion to physical objects and settings - the t-shirt, the spilled wine, the telephones, New York, the carnations - this is pure lunar preservation, capturing the thousand small details that defined a relationship. Even after the love has deepened from bright red into a faded, lingering maroon, Cancer remembers every single moment and carries it with them years later.",
       "secondChoice": "Lavender Haze"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "The Smallest Man Who Ever Lived",
       "lyric": "“And in plain sight you hid, but you are what you did, and I’ll forget you but I’ll never forgive the smallest man who ever lived”",
       "description": "After ten eras of tender devotion, The Smallest Man Who Ever Lived reveals what happens when vengeful Cancer finally emerges. Cancerian principles revolve heavily around emotional safety - and when someone betrays their trust and shatters that security, the claws come out. Armed with an eidetic emotional memory, Cancer turns this track into an itemised ledger straight from their archive of past hurts. Generally forgiving by nature, push a Cancer past their breaking point and they will sever the tie completely to protect their heart."
@@ -376,7 +376,7 @@ window.songbookData = {
       "description": "Looking past its glittering synth-pop surface, Bejeweled ties directly into the core Leo theme of knowing your own worth. When someone takes advantage of Leo’s warmth, loyalty, and generosity, there inevitably comes a moment when Leo steps back into the light to remind them what they took for granted. Often misread as sheer ego, Bejeweled isn’t Leo claiming superiority - it is Leo reclaiming their radiance, and proving you can no more ask a diamond to stop sparkling than ask the sun to stop shining.",
       "secondChoice": "Karma"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "I Can Do It With A Broken Heart",
       "lyric": "“Lights, camera, bitch smile, even when you wanna die”",
       "description": "While frequently assigned to Capricorn, I Can Do It With A Broken Heart revolves around the art of performance - and nobody commands a stage quite like Leo. Unless you belong to their closest inner circle, a Leo will rarely admit they are struggling. Here we see the shadow side of Leo pride: sometimes they are so skilled at keeping the show running that nobody notices what is happening behind the curtain. Echoing The Lucky One, Leo will always keep shining, even when it costs them dearly to do so."
@@ -454,7 +454,7 @@ window.songbookData = {
       "description": "Where right where you left me finds Virgo dissecting an external situation, Anti-Hero turns that analytical microscope directly inward - unfolding like a 3 a.m. existential spiral. Virgo’s reputation for perfectionism rarely comes from vanity or rigidity; it comes from caring deeply and feeling an instinctive duty to fix what feels broken. Even in self-scrutiny, however, the track retains that signature Mercurial wit and dry self-awareness that Virgos wield so well.",
       "secondChoice": "Dear Reader"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "My Boy Only Breaks His Favourite Toys",
       "lyric": "“Cause it fit too right, puzzle pieces in the dead of night, should’ve known it was a matter of time”",
       "description": "My Boy Only Breaks His Favourite Toys reads like a Mercurial exercise in pattern recognition - replaying conversations, examining motives, and framing the whole dynamic inside a sharp metaphor. True to Virgo’s fix-it instinct, the narrator operates on the belief that thoroughly diagnosing a problem might yield the right solution. What makes the track especially poignant for Virgo is its ultimate lesson: sometimes, certain things - or people - simply cannot be fixed."
@@ -532,7 +532,7 @@ window.songbookData = {
       "description": "Essentially three straight minutes of romanticising everyday life into high art, Paris belongs unmistakably to Libra. Rather than demanding a literal flight to France, it captures the magic of conjuring the feeling of Paris wherever you happen to stand. Dismissing Libra as superficial misses the point entirely: yes, they are pouring cheap wine and calling it champagne, but they are fully in on the illusion - deliberately choosing to create beauty, charm, and romance out of thin air for someone they love.",
       "secondChoice": "Question…?"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "Fresh Out The Slammer",
       "lyric": "“Now pretty baby, I’m running back home to you, fresh out the slammer I know who my first call will be to”",
       "description": "While an unexpected pick over more traditional romantic contenders, Fresh Out The Slammer captures a vital moment in the Libra journey - walking away from a confining relationship and reclaiming the right to choose what kind of love they actually deserve. Because Libra naturally seeks equilibrium, remaining in an unbalanced dynamic eventually requires stepping out of it altogether. Far from confirming the cliché that Libra simply cannot be alone, the track radiates quiet optimism - proving they have survived something stifling and emerged with their heart free, hopeful, and ready to love on their own terms."
@@ -610,7 +610,7 @@ window.songbookData = {
       "description": "Co-ruled in modern astrology by Pluto - the planet of transformation, power, and rebirth - Scorpio finds its sharpest reflection in Would’ve, Could’ve, Should’ve. Rather than merely wallowing in darkness, the song asks a profoundly Plutonian question: what did this painful experience turn me into, and how do I reclaim what was taken? While Scorpio’s shadow side can trap them in obsessive replay, it stems from a perceptive need to uncover the complete, unvarnished truth before they can finally heal and rise from the ashes.",
       "secondChoice": "Vigilante Shit"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "Who’s Afraid Of Little Old Me?",
       "lyric": "“Well you should be, ‘cause you lured me, and you hurt me, and you taught me, you caged me then you called me crazy”",
       "description": "While fiery enough for Aries, this definitive anthem of female rage belongs unmistakably to Scorpio. Anchored in the recurring theme of reclaiming personal power, Who’s Afraid Of Little Old Me? depicts a Scorpio who has been belittled, caged, and betrayed - yet instead of breaking, emerges on the other side more formidable than ever. Like all water signs, Scorpio carries past hurts deeply, however, where Cancer withdraws into its shell and Pisces escapes into fantasy, Scorpio transforms pain into pure power."
@@ -688,7 +688,7 @@ window.songbookData = {
       "description": "Since Jupiter rules fortune, higher truth, and optimism, Sagittarius naturally gravitates toward the bigger picture. Largely uninterested in petty revenge, manipulation, or hidden agendas, their instinct after being hurt is simply to extract the lesson and keep moving forward. Too invested in living fully and trusting the universe to balance the scales, Sagittarius delivers Karma with their signature blend of blunt honesty and dry humour.",
       "secondChoice": "Midnight Rain"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "Florida!!!",
       "lyric": "“I need to forget, so take me to Florida, I’ve got some regrets, I’ll bury them in Florida”",
       "description": "Far deeper than a simple nod to travel, Florida!!! speaks directly to Jupiter’s role as the planet of expansion. Whenever Sagittarius feels life closing in or turning too small, an intense restlessness takes over - sparking the instinct to shift surroundings in the belief that a fresh horizon will bring new perspective and reinvention. Rather than mere avoidance, it reflects a genuine Sagittarian faith that something wider and more interesting is always waiting just beyond the next border."
@@ -766,7 +766,7 @@ window.songbookData = {
       "description": "After weathering the quiet endurance of folklore and evermore, Capricorn claims Midnights’s defining coming-of-age anthem. Through Saturn’s characteristics of discipline, responsibility, and time itself, Capricorn is so often flattened into a caricature of cold ambition, when their true focus is wisdom earned through lived experience. Every painful detour and burned bridge becomes part of the architecture of who they are, leading to the ultimate Saturnian realisation - they were already enough from the very beginning.",
       "secondChoice": "Mastermind"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "So Long, London",
       "lyric": "“Just how low did you think I’d go before I’d self-implode, before I’d have to go be free?”",
       "description": "Building directly on Capricorn’s unmatched endurance, So Long, London captures the quiet, heartbreaking turning point when they finally realise they have been carrying a relationship completely alone. Having exhausted every practical effort to save what they built, Capricorn arrives at an evolved Saturnian truth - letting go is not an admission of failure. It is the hard-won wisdom of knowing the relationship didn’t end because they stopped loving, and that the weight is no longer theirs to carry."
@@ -844,7 +844,7 @@ window.songbookData = {
       "description": "Dismantling the lazy caricature of Aquarius as merely weird or aloof, Dear Reader spotlights what actually defines them: fiercely independent thought and a gift for processing emotion through concepts and ideas rather than theatrical displays. Deeply uninterested in blind hero worship, Aquarius uses Dear Reader to hand power back to the listener - encouraging everyone to question authority, challenge orthodoxy, and think for themselves, even when it means questioning the narrator. Wonderfully paradoxical, it captures Aquarius to perfection.",
       "secondChoice": "Glitch"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "Down Bad",
       "lyric": "“Show me that this world is bigger than us, then sent me back where I came from”",
       "description": "Playing directly off the longstanding trope of Aquarius as the alien of the zodiac, Down Bad explores what happens when a connection feels so otherworldly that returning to ordinary reality feels intolerable. True to their habit of processing overwhelming feelings through complex thought, the track unfolds like an attempt to rationalise an impossible emotion inside a distinctly Aquarian metaphor: was it real, why did it happen, and how do you explain an abduction to anyone who wasn’t there?"
@@ -922,7 +922,7 @@ window.songbookData = {
       "description": "Governed in modern astrology by Neptune - the planet of dreams, imagination, and the subconscious - Pisces finds its purest dreamscape on Snow On The Beach. Blurring the boundary between fantasy and reality where Pisces feels most at home, the track abandons rigid logic in favour of pure, wide-eyed awe at a love unfolding right before them. Capturing that signature childlike wonder, it reminds us that even after disappointment, Pisces remains miraculously open to magic.",
       "secondChoice": "Sweet Nothing"
     },
-    "TTPD": {
+    "The Tortured Poets Department": {
       "song": "loml",
       "lyric": "“I wish I could un-recall how we almost had it all”",
       "description": "Far more than mourning a single person, loml captures Pisces grieving an entire universe they truly believed in. Most closely associated with soulmates, Pisces rarely falls for an individual alone - they fall for the sprawling cosmos they build around that connection, meaning its collapse feels like losing an entire belief system. Even after the breakdown, Pisces often clings to the idealised version of who they hoped someone would be, confronting a devastating Piscean realisation: the fantasy they believed in was real, right up until it wasn’t."
