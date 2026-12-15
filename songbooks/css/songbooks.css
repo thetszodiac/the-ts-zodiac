@@ -188,7 +188,7 @@ main {
   letter-spacing: 3px;
   text-align: center;
   text-transform: uppercase;
-  margin-bottom: 20px;
+  margin-bottom: 8px;
 }
 
 /* Album */
@@ -388,7 +388,7 @@ footer p {
   font-size: 23px;
   font-style: italic;
   text-align: center;
-  margin: -12px 0 20px;
+  margin: -12px 0 10px;
 }
 
 .zodiac-journey {
@@ -427,16 +427,16 @@ footer p {
 }
 
 .songbook-entry .songbook-title {
-  text-align: center;
+  text-align: left;
 }
 
 .songbook-entry .songbook-lyric {
-  text-align: center;
+  text-align: left;
   margin-top: 0;
 }
 
 .songbook-entry .songbook-description {
-  text-align: center;
+  text-align: left;
   margin-top: 0;
 }
 
