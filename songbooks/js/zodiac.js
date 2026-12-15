@@ -29,7 +29,7 @@ const albumOrder = [
   "folklore",
   "evermore",
   "Midnights",
-  "TTPD",
+  "The Tortured Poets Department",
   "The Anthology",
   "The Life of a Showgirl"
 ];
