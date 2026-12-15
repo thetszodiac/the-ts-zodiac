@@ -194,11 +194,16 @@ main {
 /* Album */
 
 .songbook-album {
-  color: var(--champagne-gold);
+  color: var(--muted-gold);
   font-family: 'Cormorant Garamond', serif;
-  font-size: 29px;
-  font-weight: 500;
-  margin-bottom: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: right;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid rgba(155, 139, 107, 0.45);
 }
 
 /* Song title */
@@ -209,7 +214,9 @@ main {
   font-size: 34px;
   font-weight: 600;
   line-height: 1.2;
-  margin-bottom: 16px;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 10px;
 }
 
 /* Lyric */
@@ -220,7 +227,9 @@ main {
   font-size: 15px;
   font-style: italic;
   line-height: 1.8;
-  margin-bottom: 18px;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 28px;
 }
 
 /* Description */
@@ -230,6 +239,8 @@ main {
   font-family: 'DM Sans', sans-serif;
   font-size: 14px;
   line-height: 1.8;
+  text-align: center;
+  margin-top: 0;
   margin-bottom: 20px;
 }
 
@@ -294,8 +305,8 @@ footer p {
   }
 
   .songbook-album {
-    font-size: 26px;
-  }
+  font-size: 15px;
+}
 
   .songbook-title {
     font-size: 30px;
@@ -398,16 +409,8 @@ footer p {
 
 /* Individual album entries */
 
-.songbook-entry {
-  padding: 30px 28px;
-  margin-bottom: 22px;
-  background: var(--soft-black);
-  border: 1px solid rgba(155, 139, 107, 0.35);
-  border-radius: 7px;
-}
-
 .songbook-entry .songbook-album {
-  text-align: center;
+  text-align: right;
   margin-top: 0;
 }
 
@@ -417,11 +420,12 @@ footer p {
 
 .songbook-entry .songbook-lyric {
   text-align: center;
-  margin-top: 18px;
+  margin-top: 0;
 }
 
 .songbook-entry .songbook-description {
-  margin-top: 20px;
+  text-align: center;
+  margin-top: 0;
 }
 
 .songbook-entry .songbook-alternative {
