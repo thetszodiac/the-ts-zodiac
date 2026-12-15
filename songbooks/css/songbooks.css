@@ -24,7 +24,7 @@
 
 body {
   margin: 0;
-  background: var(--cosmic-black);
+  background: #000000;
   color: var(--starlight-ivory);
   font-family: 'DM Sans', sans-serif;
   font-size: 15px;
