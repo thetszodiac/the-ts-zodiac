@@ -1,148 +1,15 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The TS Zodiac | About Me</title>
-
-  <link rel="stylesheet" href="songbooks/css/songbooks.css">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <style>
-    .about-page {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 28px 100px;
-    }
-
-    .about-content {
-      margin-top: 65px;
-    }
-
-.home-nav {
-  padding: 18px 36px 0;
-  text-align: left;
-}
-
-.home-nav a {
-  color: var(--muted-gold);
-  font-family: var(--body-font);
-  font-size: var(--font-label);
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-decoration: none;
-  text-transform: uppercase;
-  transition: color 0.3s ease;
-}
-
-.home-nav a:hover {
-  color: var(--champagne-gold);
-}
-
-.home-nav a:focus-visible {
-  outline: 1px solid var(--champagne-gold);
-  outline-offset: 5px;
-}
-
-@media (max-width: 760px) {
-  .home-nav {
-    padding: 18px 24px 0;
-  }
-}
-
-    
-.about-photo {
-  float: left;
-  width: 190px;
-  height: auto;
-  margin: 6px 24px 14px 0;
-  border: 1px solid var(--antique-gold);
-  padding: 4px;
-}
-
-@media (max-width: 600px) {
-  .about-photo {
-    width: 145px;
-    margin: 5px 16px 10px 0;
-  }
-}
-
-.about-title {
-  color: var(--muted-gold);
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 20px;
-  font-weight: 400;
-  text-align: center;
-  line-height: 1.15;
-  margin-bottom: 35px;
-}
-
-    .about-content p {
-      color: var(--starlight-ivory);
-      font-family: 'DM Sans', sans-serif;
-      font-size: 17px;
-      line-height: 1.8;
-      margin-bottom: 24px;
-    }
-
-    .about-content h2 {
-      color: var(--champagne-gold);
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 27px;
-      font-weight: 500;
-      letter-spacing: 2px;
-      text-align: center;
-      margin: 45px 0 22px;
-    }
-
-    .about-divider {
-      border: 0;
-      border-top: 1px solid var(--muted-gold);
-      width: 55%;
-      margin: 40px auto;
-      opacity: 0.6;
-    }
-
-    @media (max-width: 600px) {
-      .about-page {
-        padding: 0 22px 70px;
-      }
-
-      .about-content {
-        margin-top: 45px;
-      }
-
-      .about-title {
-        font-size: 20px;
-      }
-
-      .about-content p {
-        font-size: 16px;
-      }
-
-      .about-content h2 {
-        font-size: 24px;
-      }
-    }
-
-  
 /* =========================
    SITE NAVIGATION
 ========================= */
 
 /* Hamburger button */
 
-/* Hamburger position below banner */
-
-.menu-bar {
-  padding: 12px 22px 0;
-}
-
 .menu-toggle {
+  position: fixed;
+  top: 22px;
+  right: 22px;
+  z-index: 1002;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -319,18 +186,17 @@ body.menu-open {
   </header>
 
   
+
 <!-- Site navigation -->
-<div class="menu-bar">
-  <button class="menu-toggle"
-          id="menuToggle"
-          aria-label="Open navigation menu"
-          aria-expanded="false"
-          aria-controls="siteMenu">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
-</div>
+<button class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="siteMenu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
 
 <!-- Navigation backdrop -->
 <div class="menu-backdrop" id="menuBackdrop"></div>
@@ -351,7 +217,7 @@ body.menu-open {
       <div class="submenu">
         <a href="#">Birth Chart</a>
         <a href="#">Big Three</a>
-        <a href="#">Surprise Song Oracle</a>
+        <a href="#">Surprise Songs</a>
       </div>
     </details>
 
