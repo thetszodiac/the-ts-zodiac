@@ -98,4 +98,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
   });
 
+  // Open a generator automatically when selected from site navigation
+  const params = new URLSearchParams(window.location.search);
+  const requestedGenerator = params.get("generator");
+
+  if (requestedGenerator) {
+    const matchingButton = [...buttons].find(
+      button => button.dataset.generator === requestedGenerator
+    );
+
+    if (matchingButton) {
+      matchingButton.click();
+    }
+  }
+
 });
