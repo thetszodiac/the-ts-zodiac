@@ -1,11 +1,6 @@
-
-
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The TS Zodiac | About Me</title>
@@ -13,452 +8,332 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
   <style>
-    
+    /* =========================
+       ABOUT PAGE
+    ========================= */
     .about-page {
       max-width: 900px;
       margin: 0 auto;
       padding: 0 28px 100px;
     }
-
     .about-content {
+      display: flow-root;
       margin-top: 65px;
     }
-
-.home-nav {
-  padding: 18px 36px 0;
-  text-align: left;
-}
-
-.home-nav a {
-  color: var(--muted-gold);
-  font-family: var(--body-font);
-  font-size: var(--font-label);
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-decoration: none;
-  text-transform: uppercase;
-  transition: color 0.3s ease;
-}
-
-.home-nav a:hover {
-  color: var(--champagne-gold);
-}
-
-.home-nav a:focus-visible {
-  outline: 1px solid var(--champagne-gold);
-  outline-offset: 5px;
-}
-
-@media (max-width: 760px) {
-  .home-nav {
-    padding: 18px 24px 0;
-  }
-
-}
-
-.about-photo {
-  float: left;
-  width: 190px;
-  height: auto;
-  margin: 6px 24px 14px 0;
-  border: 1px solid var(--antique-gold);
-  padding: 4px;
-}
-
-@media (max-width: 600px) {
-  .about-photo {
-    width: 145px;
-    margin: 5px 16px 10px 0;
-  }
-
-}
-
-.about-title {
-  color: var(--muted-gold);
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 20px;
-  font-weight: 400;
-  text-align: center;
-  line-height: 1.15;
-  margin-bottom: 35px;
-
-}
-
+    .about-title {
+      color: var(--muted-gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.15;
+      text-align: center;
+      margin-bottom: 35px;
+    }
     .about-content p {
       color: var(--starlight-ivory);
       font-family: 'DM Sans', sans-serif;
       font-size: 17px;
       line-height: 1.8;
       margin-bottom: 24px;
-
     }
-
-    .about-content h2 {
-      color: var(--champagne-gold);
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 27px;
-      font-weight: 500;
-      letter-spacing: 2px;
-      text-align: center;
-      margin: 45px 0 22px;
-
+    .about-photo {
+      float: left;
+      width: 190px;
+      height: auto;
+      margin: 6px 24px 14px 0;
+      padding: 4px;
+      border: 1px solid var(--antique-gold);
     }
-
     .about-divider {
-      border: 0;
-      border-top: 1px solid var(--muted-gold);
       width: 55%;
       margin: 40px auto;
+      border: 0;
+      border-top: 1px solid var(--muted-gold);
       opacity: 0.6;
-
     }
-
     @media (max-width: 600px) {
       .about-page {
         padding: 0 22px 70px;
       }
-
       .about-content {
         margin-top: 45px;
       }
-
-      .about-title {
-        font-size: 20px;
+      .about-photo {
+        width: 145px;
+        margin: 5px 16px 10px 0;
       }
-
       .about-content p {
         font-size: 16px;
       }
-
-      .about-content h2 {
-        font-size: 24px;
-      }
-
     }
-
-
-/* =========================
-   SITE NAVIGATION
-========================= */
-
-/* Hamburger button */
-
-.menu-toggle {
-  position: absolute;
-  top: 22px;
-  left: 22px;
-  z-index: 1002;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 6px;
-  width: 42px;
-  height: 42px;
-  padding: 8px;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-}
-
-.menu-toggle span {
-  display: block;
-  width: 100%;
-  height: 2px;
-  background: var(--champagne-gold);
-  transition: opacity 0.3s ease;
-}
-
-header {
-  position: relative;
-}
-
-/* Dark backdrop */
-
-.menu-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  background: rgba(0, 0, 0, 0.7);
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.35s ease, visibility 0.35s ease;
-}
-
-.menu-backdrop.is-visible {
-  opacity: 1;
-  visibility: visible;
-}
-
-/* Slide-out drawer */
-
-.site-menu {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 1001;
-  width: min(380px, 48vw);
-  height: 100vh;
-  height: 100dvh;
-  padding: 35px 22px;
-  box-sizing: border-box;
-  overflow-y: auto;
-  background: var(--cosmic-black);
-  border-right: 1px solid var(--muted-gold);
-  transform: translateX(-100%);
-  transition: transform 0.35s ease;
-}
-
-.site-menu.is-open {
-  transform: translateX(0);
-}
-
-body.menu-open .menu-toggle {
-  opacity: 0;
-  pointer-events: none;
-}
-
-/* Menu heading */
-
-.menu-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: 22px;
-  border-bottom: 1px solid var(--muted-gold);
-  color: var(--champagne-gold);
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 18px;
-  letter-spacing: 0.12em;
-}
-
-.menu-close {
-  background: transparent;
-  border: none;
-  color: var(--champagne-gold);
-  font-size: 30px;
-  cursor: pointer;
-}
-
-/* Menu links */
-
-.menu-links {
-  display: flex;
-  flex-direction: column;
-  margin-top: 25px;
-}
-
-.menu-group,
-.menu-direct-link {
-  padding: 17px 0;
-  border-bottom: 1px solid rgba(116, 107, 87, 0.5);
-}
-
-.menu-group summary,
-.menu-direct-link {
-  color: var(--muted-gold);
-  font-family: var(--body-font);
-  font-size: var(--font-label);
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-decoration: none;
-  text-transform: uppercase;
-  cursor: pointer;
-}
-
-.menu-group summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  list-style: none;
-}
-
-.menu-group summary::-webkit-details-marker {
-  display: none;
-}
-
-.menu-group summary::after {
-  content: '+';
-  color: var(--champagne-gold);
-  font-size: 18px;
-}
-
-.menu-group[open] summary::after {
-  content: '−';
-}
-
-.menu-direct-link {
-  display: block;
-}
-
-.menu-group summary:hover,
-.menu-direct-link:hover {
-  color: var(--champagne-gold);
-}
-
-/* Nested links */
-
-.submenu {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  padding: 18px 0 2px 12px;
-}
-
-.submenu a {
-  color: var(--starlight-ivory);
-  font-family: var(--body-font);
-  font-size: 13px;
-  line-height: 1.5;
-  text-decoration: none;
-  letter-spacing: 0.04em;
-}
-
-.submenu a:hover {
-  color: var(--champagne-gold);
-}
-
-/* Prevent background scrolling */
-
-body.menu-open {
-  overflow: hidden;
-}
-
-    
+    /* =========================
+       SITE NAVIGATION
+    ========================= */
+    /* Hamburger button */
+    header {
+      position: relative;
+    }
+    .menu-toggle {
+      position: absolute;
+      top: 22px;
+      left: 22px;
+      z-index: 1002;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+      width: 42px;
+      height: 42px;
+      padding: 8px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+    .menu-toggle span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background: var(--champagne-gold);
+    }
+    body.menu-open .menu-toggle {
+      opacity: 0;
+      pointer-events: none;
+    }
+    /* Navigation backdrop */
+    .menu-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.7);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+    .menu-backdrop.is-visible {
+      opacity: 1;
+      visibility: visible;
+    }
+    /* Slide-out drawer */
+    .site-menu {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1001;
+      width: min(380px, 48vw);
+      height: 100vh;
+      height: 100dvh;
+      padding: 35px 22px;
+      box-sizing: border-box;
+      overflow-y: auto;
+      background: var(--cosmic-black);
+      border-right: 1px solid var(--muted-gold);
+      transform: translateX(-100%);
+      transition: transform 0.35s ease;
+    }
+    .site-menu.is-open {
+      transform: translateX(0);
+    }
+    /* Drawer heading */
+    .menu-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--muted-gold);
+      color: var(--champagne-gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      letter-spacing: 0.12em;
+    }
+    .menu-close {
+      background: transparent;
+      border: none;
+      color: var(--champagne-gold);
+      font-size: 30px;
+      cursor: pointer;
+    }
+    /* Main menu links */
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+      margin-top: 25px;
+    }
+    .menu-group,
+    .menu-direct-link {
+      padding: 17px 0;
+      border-bottom: 1px solid rgba(116, 107, 87, 0.5);
+    }
+    .menu-group summary,
+    .menu-direct-link {
+      color: var(--muted-gold);
+      font-family: var(--body-font);
+      font-size: var(--font-label);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .menu-group summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      list-style: none;
+    }
+    .menu-group summary::-webkit-details-marker {
+      display: none;
+    }
+    .menu-group summary::after {
+      content: '+';
+      color: var(--champagne-gold);
+      font-size: 18px;
+    }
+    .menu-group[open] summary::after {
+      content: '−';
+    }
+    .menu-direct-link {
+      display: block;
+    }
+    .menu-group summary:hover,
+    .menu-direct-link:hover {
+      color: var(--champagne-gold);
+    }
+    /* Nested menu links */
+    .submenu {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      padding: 18px 0 2px 12px;
+    }
+    .submenu a {
+      color: var(--starlight-ivory);
+      font-family: var(--body-font);
+      font-size: 13px;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+    .submenu a:hover {
+      color: var(--champagne-gold);
+    }
+    /* Prevent background scrolling */
+    body.menu-open {
+      overflow: hidden;
+    }
   </style>
 </head>
-
 <body>
-
+  <!-- Header and banner -->
   <header>
     <img src="assets/TSZ-banner.PNG" alt="The TS Zodiac" class="hero-banner">
-  </header>
-
-
-<!-- Site navigation -->
-<button class="menu-toggle"
-        id="menuToggle"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="siteMenu">
-  <span></span>
-  <span></span>
-  <span></span>
-</button>
-
-<!-- Navigation backdrop -->
-<div class="menu-backdrop" id="menuBackdrop"></div>
-
-<!-- Slide-out navigation -->
-<nav class="site-menu" id="siteMenu" aria-label="Main navigation">
-  <div class="menu-header">
-    <span>THE TS ZODIAC</span>
-    <button class="menu-close" id="menuClose" aria-label="Close navigation menu">
-      &times;
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="siteMenu">
+      <span></span>
+      <span></span>
+      <span></span>
     </button>
-  </div>
-
-  <div class="menu-links">
-
-    <details class="menu-group">
-      <summary>Generators</summary>
-      <div class="submenu">
-        <a href="#">Birth Chart</a>
-        <a href="#">Big Three</a>
-        <a href="#">Surprise Songs</a>
-      </div>
-    </details>
-
-    <details class="menu-group">
-      <summary>Songbooks</summary>
-      <div class="submenu">
-        <a href="songbooks/zodiac.html">By Zodiac Sign</a>
-        <a href="songbooks/albums.html">By Album</a>
-      </div>
-    </details>
-
-    <a class="menu-direct-link" href="#">Forecasts</a>
-
-    <a class="menu-direct-link" href="about.html">About</a>
-
-  </div>
-</nav>
-
-<main class="about-page">
-
+  </header>
+  <!-- Navigation backdrop -->
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+  <!-- Slide-out navigation -->
+  <nav class="site-menu" id="siteMenu" aria-label="Main navigation">
+    <div class="menu-header">
+      <span>THE TS ZODIAC</span>
+      <button class="menu-close"
+              id="menuClose"
+              aria-label="Close navigation menu">
+        &times;
+      </button>
+    </div>
+    <div class="menu-links">
+      <details class="menu-group">
+        <summary>Generators</summary>
+        <div class="submenu">
+          <a href="#">Birth Chart</a>
+          <a href="#">Big Three</a>
+          <a href="#">Surprise Songs</a>
+        </div>
+      </details>
+      <details class="menu-group">
+        <summary>Songbooks</summary>
+        <div class="submenu">
+          <a href="songbooks/zodiac.html">By Zodiac Sign</a>
+          <a href="songbooks/albums.html">By Album</a>
+        </div>
+      </details>
+      <a class="menu-direct-link" href="#">Forecasts</a>
+      <a class="menu-direct-link" href="about.html">About</a>
+    </div>
+  </nav>
+  <!-- About page content -->
+  <main class="about-page">
     <section class="about-content">
-      <h1 class="about-title">Once upon a time, the planets and the fates and all the stars aligned...</h1>
-<p>Oh hi! Thank you for visiting The TS Zodiac. I thought I would introduce myself and tell you a little about how this website came to life.</p>
-
-<img
-  src="assets/IMG_0399.jpeg"
-  alt="Rep girl"
-  class="about-photo"
->
-
-<p>My name is Kate, I'm 37 and I live in the north-east of England with my husband and my two mini Swiftie daughters.</p>
-
-<hr class="about-divider">
-
-<p>I've been a fan of Taylor's music ever since I heard the cover of Mean on Glee. I fell in love with Speak Now, then Red dropped shortly afterwards and I was hooked. If you know me, you'll know that Reputation is my soul album.</p>
-
-<hr class="about-divider">
-
-<p>I've also been a lover of astrology for my entire life, and my own Big Three placements are Aries Sun, Scorpio Moon and Libra Rising. I am by no means a professional, and all of my content is intended for entertainment purposes only - everything published here is based on my own personal opinion. The songs, albums and mashups you love and relate to most are always the most valid!</p>
-
-<div style="clear: both;"></div>
-
-<hr class="about-divider">
-
-<p>I'm an active member of the wonderful Swifties community on Threads. One day, I made a simple post assigning each zodiac sign a song from Debut. The community seemed to really love it, so I thought, "Why not keep going with every single album?" As I continued through Taylor's discography, my choices became more nuanced and I started adding descriptions, lyrics and secondary choices.</p>
-
-<hr class="about-divider">
-
-<p>From there, I worked on other Swiftie x astrology projects, such as generators, surveys and weekly forecasts. Combining two of my hyperfixations has brought me so much joy, and I hope you enjoy reading my content as much as I love creating it.</p>
-
+      <h1 class="about-title">
+        Once upon a time, the planets and the fates and all the stars aligned...
+      </h1>
+      <p>
+        Oh hi! Thank you for visiting The TS Zodiac. I thought I would introduce myself and tell you a little about how this website came to life.
+      </p>
+      <img
+        src="assets/IMG_0399.jpeg"
+        alt="Rep girl"
+        class="about-photo"
+      >
+      <p>
+        My name is Kate, I'm 37 and I live in the north-east of England with my husband and my two mini Swiftie daughters.
+      </p>
+      <hr class="about-divider">
+      <p>
+        I've been a fan of Taylor's music ever since I heard the cover of Mean on Glee. I fell in love with Speak Now, then Red dropped shortly afterwards and I was hooked. If you know me, you'll know that Reputation is my soul album.
+      </p>
+      <hr class="about-divider">
+      <p>
+        I've also been a lover of astrology for my entire life, and my own Big Three placements are Aries Sun, Scorpio Moon and Libra Rising. I am by no means a professional, and all of my content is intended for entertainment purposes only - everything published here is based on my own personal opinion. The songs, albums and mashups you love and relate to most are always the most valid!
+      </p>
+      <hr class="about-divider">
+      <p>
+        I'm an active member of the wonderful Swifties community on Threads. One day, I made a simple post assigning each zodiac sign a song from Debut. The community seemed to really love it, so I thought, "Why not keep going with every single album?" As I continued through Taylor's discography, my choices became more nuanced and I started adding descriptions, lyrics and secondary choices.
+      </p>
+      <hr class="about-divider">
+      <p>
+        From there, I worked on other Swiftie x astrology projects, such as generators, surveys and weekly forecasts. Combining two of my hyperfixations has brought me so much joy, and I hope you enjoy reading my content as much as I love creating it.
+      </p>
     </section>
-
   </main>
-
   <!-- Footer -->
-
   <footer>
     <p>© 2026 The TS Zodiac</p>
     <p>An independent fan project.<br>Not affiliated with Taylor Swift.</p>
   </footer>
-
-
-<script>
-  const menuToggle = document.getElementById('menuToggle');
-  const menuClose = document.getElementById('menuClose');
-  const siteMenu = document.getElementById('siteMenu');
-  const menuBackdrop = document.getElementById('menuBackdrop');
-
-  function openMenu() {
-    siteMenu.classList.add('is-open');
-    menuBackdrop.classList.add('is-visible');
-    menuToggle.setAttribute('aria-expanded', 'true');
-    document.body.classList.add('menu-open');
-  }
-
-  function closeMenu() {
-    siteMenu.classList.remove('is-open');
-    menuBackdrop.classList.remove('is-visible');
-    menuToggle.setAttribute('aria-expanded', 'false');
-    document.body.classList.remove('menu-open');
-  }
-
-  menuToggle.addEventListener('click', openMenu);
-  menuClose.addEventListener('click', closeMenu);
-  menuBackdrop.addEventListener('click', closeMenu);
-
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') closeMenu();
-  });
-</script>
-
-  
+  <!-- Navigation functionality -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const menuClose = document.getElementById('menuClose');
+    const siteMenu = document.getElementById('siteMenu');
+    const menuBackdrop = document.getElementById('menuBackdrop');
+    function openMenu() {
+      siteMenu.classList.add('is-open');
+      menuBackdrop.classList.add('is-visible');
+      menuToggle.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('menu-open');
+    }
+    function closeMenu() {
+      siteMenu.classList.remove('is-open');
+      menuBackdrop.classList.remove('is-visible');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('menu-open');
+    }
+    menuToggle.addEventListener('click', openMenu);
+    menuClose.addEventListener('click', closeMenu);
+    menuBackdrop.addEventListener('click', closeMenu);
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeMenu();
+    });
+  </script>
 </body>
-
 </html>
