@@ -216,8 +216,8 @@ function showZodiac(sign) {
     lyric.textContent = entry.lyric;
 
     const description = document.createElement("p");
-    description.className = "songbook-description";
-    description.innerHTML = album.description;
+description.className = "songbook-description";
+descriptionElement.innerHTML = album.description;
 
     article.appendChild(albumHeading);
     article.appendChild(songTitle);
