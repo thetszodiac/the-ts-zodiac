@@ -102,7 +102,7 @@ window.songbookData = {
     },
     "Red": {
       "song": "Begin Again",
-      "lyric": "“ about the movies that your family watches every single Christmas and I want to talk about that”",
+      "lyric": "“I've been spending the last eight months thinking all love ever does is break and burn and end”",
       "description": "<i>Begin Again finds a Taurus whose sense of comfort and security has been shaken, slowly making their way back toward something new. It illustrates the Taurus healing process with remarkable precision - not through dramatic gestures or a whirlwind romance, but through patience, consistency, and someone who makes them feel safe enough to open up again. Taurus is won over by the smallest details - someone who laughs at their jokes, respects their niche collections, pulls out their chair, and proves they are valued.",
       "secondChoice": "Stay Stay Stay"
     },
