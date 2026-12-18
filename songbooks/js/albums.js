@@ -36,7 +36,7 @@ const albumOrder = [
 
 const albumProfiles = {
   "Debut": {
-    description: "Debut is an album of beginnings - first loves, first heartbreaks, small-town dreams, insecurity, friendship and the dizzying feeling of figuring out who you are. It captures the zodiac at its most youthful - hopeful, opinionated, and endlessly curious - with every sign finding its own way to turn a big feeling into a story."
+    description: "Debut is an album of beginnings - first loves, first heartbreaks, small-town dreams, insecurity, friendship and the dizzying feeling of figuring out who you are. It captures the zodiac at its most youthful - hopeful and endlessly curious - with every sign finding its own way to turn a big feeling into a story."
   },
 
   "Fearless": {
@@ -44,7 +44,7 @@ const albumProfiles = {
   },
 
   "Speak Now": {
-    description: "Speak Now is all about finding your voice - saying what you mean, taking risks, rewriting the ending and refusing to let the important things go unsaid. It captures the zodiac at its most expressive - impulsive, dramatic, and unapologetically honest - with every sign finding its own way to step into the spotlight and finally say what’s on their mind."
+    description: "Speak Now is all about finding your voice - saying what you mean, taking risks, rewriting the ending and refusing to let the important things go unsaid. It captures the zodiac at its most expressive - impulsive and unapologetically honest - with every sign finding its own way to step into the spotlight and finally say what’s on their mind."
   },
 
   "Red": {
@@ -60,7 +60,7 @@ const albumProfiles = {
   },
 
   "Lover": {
-    description: "Lover is, naturally, about love in all its forms - joy, devotion, flirtation, nostalgia, anxiety and the fear of losing something precious. It captures the zodiac at its most tender and hopeful, but also its most vulnerable - learning that sometimes the hardest part of love is believing you’re allowed to keep it."
+    description: "Lover is, naturally, about love in all its forms - joy, devotion, flirtation, nostalgia and anxiety, but also the fear of losing something precious. It captures the zodiac at its most tender and hopeful, but also its most vulnerable - learning that sometimes the hardest part of love is believing you’re allowed to keep it."
   },
 
   "folklore": {
@@ -72,7 +72,7 @@ const albumProfiles = {
   },
 
   "Midnights": {
-    description: "Midnights is a collection of sleepless thoughts, old wounds, secret desires, self-sabotage and the uncomfortable truths that surface when the world goes quiet. It captures the zodiac at its most unguarded and contemplative - when every sign is left alone with its memories, its insecurities and the questions it tries not to ask in daylight."
+    description: "Midnights is a collection of sleepless thoughts, old wounds, secret desires, self-sabotage and the uncomfortable truths that surface when the world goes quiet. It captures the zodiac at its most unguarded and contemplative - when every sign is left alone with their memories, their insecurities and the questions they try not to ask in daylight."
   },
 
   "The Tortured Poets Department": {
@@ -196,7 +196,7 @@ results.appendChild(albumDescription);
 
     const description = document.createElement("p");
     description.className = "songbook-description";
-    description.textContent = entry.description;
+    descriptionElement.textContent = album.description;
 
     article.appendChild(signHeading);
     article.appendChild(songTitle);
