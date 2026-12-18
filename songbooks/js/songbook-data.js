@@ -85,25 +85,25 @@ window.songbookData = {
     "Debut": {
       "song": "Mary’s Song (Oh My My My)",
       "lyric": "“I’ll be eighty seven, you’ll be eighty nine, I’ll still look at you like the stars that shine in the sky”",
-      "description": "Taurus rarely begins a relationship with fireworks and obsession. Instead, the love in Mary’s Song grows naturally and patiently across an entire lifetime. As a fixed earth sign, Taurus is deeply rooted in the physical world, mirrored here in the vivid imagery of childhood houses, front porches, gardens, weddings, and creek beds - all steeped in understated Venusian beauty. There is no sense of the narrator glancing at other possibilities, just two people consistently choosing one another. Few signs value loyalty and steadiness quite like Taurus.",
+      "description": "Taurus rarely begins a relationship with fireworks and obsession. Instead, the love in <i>Mary’s Song</i> grows naturally and patiently across an entire lifetime. As a fixed earth sign, Taurus is deeply rooted in the physical world, mirrored here in the vivid imagery of childhood houses, front porches, gardens, weddings, and creek beds - all steeped in understated Venusian beauty. There is no sense of the narrator glancing at other possibilities, just two people consistently choosing one another. Few signs value loyalty and steadiness quite like Taurus.",
       "secondChoice": "Tim McGraw"
     },
     "Fearless": {
       "song": "Hey Stephen",
       "lyric": "“Of all the girls tossing rocks at your window, I’ll be the one waiting there even when it’s cold”",
-      "description": "Hey Stephen offers a much softer portrait of Taurus than people often expect. Patient in love, Taurus is more than willing to wait for someone to quietly realise they are the right choice. This goes far beyond a passing crush - there is a grounded certainty here of Taurus calmly preparing to build something lasting, and communicating that nobody else can offer what they can. Without grand declarations or overdramatic confessions, the track radiates consistency, devotion, and self-assurance without ever needing to make a spectacle.",
+      "description": "<i>Hey Stephen</i> offers a much softer portrait of Taurus than people often expect. Patient in love, Taurus is more than willing to wait for someone to realise they are the right choice. This goes far beyond a passing crush - there is a grounded certainty here of Taurus calmly preparing to build something lasting, and communicating that nobody else can offer what they can. Without grand declarations or overdramatic confessions, the track radiates consistency, devotion, and self-assurance without ever needing to make a spectacle.",
       "secondChoice": "Jump Then Fall"
     },
     "Speak Now": {
       "song": "Timeless",
       "lyric": "“And sometimes there’s no proof, you just know you’re always gonna be mine”",
-      "description": "Carrying a powerful undercurrent of endurance, Timeless encapsulates the steadfast loyalty and devotion that define Taurus at their core. While it can take them time to commit, once they do, they are there for all time. Uninterested in fleeting moments, Taurus gravitates toward connections that feel lasting, meaningful, and built to withstand whatever life brings. The track captures their enduring belief that true love is worth preserving, protecting, and choosing again and again.",
+      "description": "Carrying a powerful undercurrent of endurance, <i>Timeless</i> encapsulates the steadfast loyalty and devotion that define Taurus at their core. While it can take them time to commit, once they do, they are there for all time. Uninterested in fleeting moments, Taurus gravitates toward connections that feel lasting, meaningful, and built to withstand whatever life brings. The track captures their enduring belief that true love is worth preserving, protecting, and choosing again and again.",
       "secondChoice": "Ours"
     },
     "Red": {
       "song": "Begin Again",
-      "lyric": "“I almost brought him up, but you start to talk about the movies that your family watches every single Christmas and I want to talk about that”",
-      "description": "Begin Again finds a Taurus whose sense of comfort and security has been shaken, slowly making their way back toward something new. It illustrates the Taurus healing process with remarkable precision - not through dramatic gestures or a whirlwind romance, but through patience, consistency, and someone who makes them feel safe enough to open up again. Taurus is won over by the smallest details - someone who laughs at their jokes, respects their niche collections, pulls out their chair, and proves they are valued.",
+      "lyric": "“ about the movies that your family watches every single Christmas and I want to talk about that”",
+      "description": "<i>Begin Again finds a Taurus whose sense of comfort and security has been shaken, slowly making their way back toward something new. It illustrates the Taurus healing process with remarkable precision - not through dramatic gestures or a whirlwind romance, but through patience, consistency, and someone who makes them feel safe enough to open up again. Taurus is won over by the smallest details - someone who laughs at their jokes, respects their niche collections, pulls out their chair, and proves they are valued.",
       "secondChoice": "Stay Stay Stay"
     },
     "1989": {
