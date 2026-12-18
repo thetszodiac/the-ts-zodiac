@@ -195,8 +195,8 @@ results.appendChild(albumDescription);
     // Description
 
     const description = document.createElement("p");
-    description.className = "songbook-description";
-    descriptionElement.textContent = album.description;
+description.className = "songbook-description";
+description.textContent = entry.description;
 
     article.appendChild(signHeading);
     article.appendChild(songTitle);
