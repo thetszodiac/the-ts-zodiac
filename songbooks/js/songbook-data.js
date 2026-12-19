@@ -4,13 +4,13 @@ window.songbookData = {
     "Debut": {
       "song": "Picture To Burn",
       "lyric": "“So watch me strike a match on all my wasted time, as far as I’m concerned you’re just another picture to burn”",
-      "description": "Picture To Burn is pure fire sign energy from the very first second. There's no slow build or quiet brooding, mostly because Aries would rather confront someone directly than sit around stewing in their feelings. But beneath all the confidence and loud threats, this song touches on a very specific Aries trait. As the baby of the zodiac, they're surprisingly sensitive to rejection. It's the ultimate anthem for a bruised Aries ego, delivering their verdict with their signature blunt honesty.",
+      "description": "Picture To Burn is pure fire sign energy from the opening guitar riff. There's no slow build or quiet brooding, mostly because Aries would rather confront someone directly than sit around stewing in their feelings. But beneath all the confidence and loud threats, this song touches on a very specific Aries trait. As the baby of the zodiac, they're surprisingly sensitive to rejection. It's the ultimate anthem for a bruised Aries ego, delivering their verdict with their signature blunt honesty.",
       "secondChoice": "Should’ve Said No"
     },
     "Fearless": {
       "song": "The Way I Loved You",
       "lyric": "“He’s charming and endearing and I’m comfortable... but I miss screaming and fighting and kissing in the rain”",
-      "description": "The title track might be the obvious Aries choice on this album, but The Way I Loved You captures how, for them, an overly comfortable relationship can feel like a slow death. On paper the polite, predictable guy is everything Aries should want, yet they can't stop missing the one that actually made their pulse race. They crave the kind of all-consuming passion that makes it worth acting a little recklessly, and they'll happily trade another quiet sensible dinner for screaming and fighting and kissing in the rain.",
+      "description": "The title track might be the obvious Aries choice on this album, but The Way I Loved You captures how, for them, an overly comfortable relationship can sometimes feel like a slow death. On paper the polite, predictable guy is everything Aries should want, yet they can't stop missing the one that actually made their pulse race. They tend to crave the kind of all-consuming passion that makes it worth acting a little recklessly, and they'll happily trade another quiet sensible dinner for screaming and fighting and kissing in the rain.",
       "secondChoice": "Fearless"
     },
     "Speak Now": {
@@ -28,31 +28,31 @@ window.songbookData = {
     "1989": {
       "song": "Blank Space",
       "lyric": "“So it’s gonna be forever or it’s gonna go down in flames, you can tell me when it’s over if the high was worth the pain”",
-      "description": "Blank Space perfectly captures the explosive, all-or-nothing temperament of an Aries. Both the song and the sign are driven by pure confidence and a willingness to do the thing just to see what happens. Aries loves loudly and reacts quickly, bringing a certain chaos and excitement wherever they go, and this song is practically a daring invitation for someone to join them and embrace the magic, madness, heaven and sin.",
+      "description": "Blank Space perfectly captures the typical explosive, all-or-nothing temperament of Aries. Both the song and the sign are driven by pure confidence and a willingness to do the thing just to see what happens. Aries loves loudly and reacts quickly, bringing a unique kind of chaos and excitement wherever they go, and this song is almost a dare for someone to join them and embrace the magic, madness, heaven and sin.",
       "secondChoice": "Bad Blood"
     },
     "reputation": {
       "song": "I Did Something Bad",
       "lyric": "“I can feel the flames on my skin, crimson red paint on my lips, if a man talks shit then I owe him nothing”",
-      "description": "Oh come on. I Did Something Bad was practically written for Aries. It’s completely unapologetic, refusing to waste a single second worrying about being the villain in someone else’s story. Aries doesn’t need universal approval, they just need to know they’re staying true to themselves. Bold, reactive, and always ready to meet a challenge head-on, they won't flinch if you threaten to set them on fire. They’ll double down and dare you to light them up over and over again.",
+      "description": "Oh come on. I Did Something Bad was practically written for Aries. It’s completely unapologetic and refuses to waste a single second worrying about being the villain in someone else’s story. Aries doesn’t need universal approval, they just need everyone to know they'll choose staying true to themselves over believing what anyone else says about them. And they won't flinch if you threaten to set them or their reputation on fire - they'll double down and dare you to light them up over and over again.",
       "secondChoice": "Gorgeous"
     },
     "Lover": {
       "song": "The Man",
       "lyric": "“I’d be a fearless leader, I’d be an alpha type, when everyone believes ya, what’s that like?”",
-      "description": "Aries is ruled by Mars, so no song captures that bold, assertive energy better than The Man. With a natural instinct to take charge and forge their own path, they'll immediately push back as soon as they start feeling like someone is second-guessing them. They refuse to shrink themselves to fit outdated expectations or blindly follow double standards that make zero sense, and would much rather burn the rulebook altogether than sit around waiting for permission to play the game.",
+      "description": "Aries is ruled by Mars, so no song captures that bold, assertive energy better than The Man. With a natural instinct to take charge and forge their own path, they'll immediately push back as soon as they start feeling like someone is second-guessing them. This song also reflects their immediate frustration with hypocrisy and double standards, and they'll refuse to shrink themselves to fit outdated expectations. They would much rather burn the rulebook altogether than sit around waiting for permission to play the game.",
       "secondChoice": "Afterglow"
     },
     "folklore": {
       "song": "my tears ricochet",
       "lyric": "“I didn’t have it in myself to go with grace, and so the battleships will sink beneath the waves”",
-      "description": "Aries is famous for a temper that burns hot and fast, but things get much colder when someone betrays their core values of honesty and respect. That’s where my tears ricochet comes in. Because they are so straightforward, they tend to say exactly what they mean and expect that same directness in return. When someone crosses that line through a calculated betrayal, their loyalty doesn't just fade, it vanishes permanently. Even if they lost the battle, an Aries is still going to confront things head-on and lay out every ugly truth.",
+      "description": "Aries is famous for a temper that burns hot and fast, but things get much colder when someone betrays their core values of honesty and respect. That’s where my tears ricochet comes in. Because they are so straightforward, they tend to say exactly what they mean and expect that same directness in return. When someone crosses that line through a calculated betrayal, their loyalty doesn't just fade, it vanishes permanently. Even if they know they'll lose the battle, Aries still leans towards confronting things head on and laying out every ugly truth.",
       "secondChoice": "mad woman"
     },
     "evermore": {
       "song": "closure",
       "lyric": "“Don’t treat me like some situation that needs to be handled”",
-      "description": "While this track is not a fan favourite, closure reflects Aries' outright refusal to let someone rebuild a bridge they already burned to the ground. Even though the production itself sounds messy and chaotic, Aries never actually loses their power here. Instead of accepting a fake apology just to keep the peace, they choose their own independence and lock the door on their own terms. They don't need the neat, polite ending because actually, they're fine with their spite.",
+      "description": "While this track is not a fan favourite, closure reflects Aries' outright refusal to let someone rebuild a bridge they already burned to the ground. Even though the production itself sounds messy and chaotic, Aries never actually loses their power here. Instead of accepting a fake apology just to keep the peace, they choose their own independence and lock the door on their own terms. They don't need the neat, polite ending because actually, they're fine with their spite, their tears, their beers and their candles.",
       "secondChoice": "it’s time to go"
     },
     "Midnights": {
@@ -64,17 +64,17 @@ window.songbookData = {
     "The Tortured Poets Department": {
       "song": "But Daddy I Love Him",
       "lyric": "“I’d rather burn my whole life down than listen to one more second of all this bitching and moaning”",
-      "description": "But Daddy I Love Him isn't just Aries being stereotypically angry or reckless, it captures the very Aries refusal to let anyone else dictate the terms of their life. Mars does rule aggression, but it also champions personal agency. They would much rather make a messy choice on their own and deal with the fallout themselves than let someone else call the shots. They aren't in the habit of asking for permission and they definitely aren't asking for forgiveness afterwards, but oh my god you should see your faces."
+      "description": "But Daddy I Love Him isn't just Aries being stereotypically angry or reckless, it captures the very Aries refusal to let anyone else dictate the terms of their life. Mars does rule aggression, but it also champions personal agency. They would much rather make a messy choice on their own and deal with the fallout themselves than let someone else call the shots. They aren't in the habit of asking for permission, they definitely aren't asking for forgiveness afterwards, and oh my god you should see your faces."
     },
     "The Anthology": {
       "song": "Cassandra",
       "lyric": "“When it’s burn the bitch they’re shrieking, when the truth comes out, it’s quiet”",
-      "description": "While Cassandra might seem an unconventional choice, as the first sign of the zodiac, Aries is the ultimate pioneer. They might not be prophetic in a literal sense, but they have razor sharp instincts and the nerve to call out uncomfortable truths long before anyone else is ready to hear them. Even when people push back or try to shut them down, Aries refuses to back off. It's a side of the sign that rarely gets enough credit - taking the risk to stand completely alone just to say what needs to be said. And let's be honest, no sign savours an “I told you so” quite like Aries."
+      "description": "While Cassandra might seem an unconventional choice, as the first sign of the zodiac, Aries is the ultimate pioneer. They might not be prophetic in a literal sense, but they often have razor sharp instincts and the nerve to call out uncomfortable truths long before anyone else is ready to hear them. Even when people push back or try to shut them down, Aries refuses to back off. It's a side of the sign that rarely gets enough credit - taking the risk to stand completely alone just to say what needs to be said. And let's be honest, no sign savours an “I told you so” quite like Aries."
     },
     "The Life of a Showgirl": {
       "song": "Actually Romantic",
       "lyric": "“It’s actually sweet, all the time you’ve spent on me, it’s honestly wild, all the effort you’ve put in”",
-      "description": "One thing people learn quickly about Aries is that if you come for them, they're going to lock horns with you. Actually Romantic is a fiery clapback to someone making jokes at their expense, and while other signs might shy away from the drama, a fire sign meets it head on. There is a distinctly Aries logic running through the whole song: you tried to insult me, but you gave me your undivided attention, and somehow made me the winner. It’s their unshakeable self worth and refusal to let someone else’s opinion define them that really shine here, making it a fitting end for our Aries journey.",
+      "description": "Look, if you decide to come for Aries, they're going to lock horns with you. Actually Romantic is a fiery clapback to someone making jokes at their expense, and while other signs might shy away from the drama, a fire sign meets it unflichingly. There's a distinctly Aries state of mind running through the whole song: you keep trying to insult me, but actually that means you gave me your undivided attention. It’s their unshakeable self worth and refusal to let someone else’s opinion define them that really shine here, making it a fitting end for our Aries journey.",
       "secondChoice": "CANCELLED!"
     }
   },
@@ -82,31 +82,31 @@ window.songbookData = {
     "Debut": {
       "song": "Mary’s Song (Oh My My My)",
       "lyric": "“I’ll be eighty seven, you’ll be eighty nine, I’ll still look at you like the stars that shine in the sky”",
-      "description": "Taurus rarely starts a relationship with sudden fireworks or overnight obsession. Instead, the love in Mary's Song grows patiently over an entire lifetime, taking root naturally. As a fixed earth sign, Taurus is deeply tied to the physical world, and the lyrics here are packed with beautiful Venusian details like childhood homes, front porches, gardens, and quiet creek beds. There is zero wandering eye or curiosity about what else might be out there, it's just two people consistently choosing each other year after year. No sign values loyalty and steadiness quite like Taurus.",
+      "description": "Taurus rarely starts a relationship with sudden fireworks or overnight obsession. Instead, the love in Mary's Song grows patiently over an entire lifetime, taking root naturally. As a fixed earth sign, Taurus is deeply tied to the physical world, and the lyrics here are packed with beautiful Venusian details like childhood homes, front porches, gardens, and quiet creek beds. There's no wandering eye or curiosity about what else might be out there, it's just two people consistently choosing each other year after year, and no sign values loyalty and steadiness quite like Taurus.",
       "secondChoice": "Tim McGraw"
     },
     "Fearless": {
       "song": "Hey Stephen",
       "lyric": "“Of all the girls tossing rocks at your window, I’ll be the one waiting there even when it’s cold”",
-      "description": "Hey Stephen is a much softer look at Taurus than you might expect. Earth signs are notoriously patient in love, often willing to sit back while someone slowly realises they have been the right choice all along. And rather than making a grand, theatrical confession, Taurus simply lays out the facts: nobody else is going to show up for you quite like I can. With those light, breezy hums carrying the track, the whole song feels like quiet devotion and unshakeable confidence without ever needing to make a spectacle.",
+      "description": "Hey Stephen is a much softer look at Taurus than you might expect. Earth signs tend to be patient in matters of the heart, often willing to sit back while someone slowly realises they have been the right choice all along. And rather than making a grand, theatrical confession, Taurus simply lays out the facts: nobody else is going to show up for you quite like I can. With those light, breezy hums carrying the track, the whole song feels like quiet devotion and unshakeable confidence without ever needing to make a spectacle.",
       "secondChoice": "Jump Then Fall"
     },
     "Speak Now": {
       "song": "Timeless",
       "lyric": "“And sometimes there’s no proof, you just know you’re always gonna be mine”",
-      "description": "Timeless carries a heavy undercurrent of pure endurance, perfectly capturing the kind of stubborn, steadfast devotion that only a Taurus can pull off. It might sometimes take an earth sign forever to fully commit, yet once they lock in, they are there for the long haul. They have zero interest in fleeting sparks - they want a connection built to survive whatever life throws at it. By the time the song jumps across decades and old photographs, it's cemented the core Taurus belief that something true and real is worth protecting and choosing over and over again.",
+      "description": "Timeless carries a heavy undercurrent of pure endurance, perfectly capturing the kind of stubborn, steadfast devotion that only a Taurus can pull off. While it might sometimes take them forever to fully commit, once they lock in, they're locked in for life. They usually have no interest in fleeting sparks - they want a connection built to survive whatever life throws at it. By the time the song jumps across decades and old photographs, it's cemented the core Taurus belief that something true and real is worth protecting and choosing over and over again.",
       "secondChoice": "Ours"
     },
     "Red": {
       "song": "Begin Again",
       "lyric": "“I've been spending the last eight months thinking all love ever does is break and burn and end”",
-      "description": "Begin Again is what happens when a Taurus has their sense of security shaken, then starts slowly finding their way back to something real. The track highlights the earth sign healing process, which hardly ever comes from whirlwind romance or grand gestures. Instead, Taurus opens back up through sheer patience and the quiet comfort of someone making them feel safe again. Eventually, they are completely won over by the tangible, everyday details like someone pulling out their chair, laughing at their jokes, or actually remembering the niche things they care about.",
+      "description": "Begin Again is what happens when a Taurus has their sense of security shaken, then starts slowly finding their way back to something real. The track highlights a very earth sign healing process, which hardly ever comes from whirlwind romance or grand gestures. Instead, Taurus opens back up through sheer patience and the quiet comfort of someone making them feel safe again. Eventually, they are completely won over by the tangible, everyday details like someone pulling out their chair, laughing at their jokes, or actually remembering the niche things they care about.",
       "secondChoice": "Stay Stay Stay"
     },
     "1989": {
       "song": "All You Had To Do Was Stay",
       "lyric": "“People like you always want back the love they pushed aside, but people like me are gone forever when you say goodbye”",
-      "description": "Taurus frequently gets reduced to being materialistic, but what they actually want is much simpler - someone who shows up and stays. When someone breaks that basic trust, they don't take it lightly. All You Had to Do Was Stay touches on that specific brand of heartbreak where the fix felt painfully obvious from the start. Even though Taurus may feel the urge to forgive because they love so deeply, their trademark stubbornness and self respect almost always win out once the door closes - it's just too late.",
+      "description": "Taurus frequently gets reduced to being materialistic, but what they actually want is much simpler - someone who shows up and stays. When someone breaks that basic trust, they don't take it lightly. All You Had to Do Was Stay touches on that specific brand of heartbreak where the fix felt painfully obvious from the start. Even though Taurus may feel the urge to forgive because they love so deeply, their trademark stubbornness and self respect almost always win out once the door closes - it's just too late when it could've been easy.",
       "secondChoice": "You Are In Love"
     },
     "reputation": {
@@ -118,13 +118,13 @@ window.songbookData = {
     "Lover": {
       "song": "Paper Rings",
       "lyric": "“I hate accidents except when we went from friends to this, uh huh, that’s right, you’re the one I want”",
-      "description": "Taurus almost always gets given the title track on this album, so Paper Rings gives them something a little more playful. Being ruled by Venus certainly gives them a soft spot for beauty and physical luxury, but this song proves that material comfort is never their real priority and they crave emotional security just as much as the finer things in life. Expensive jewellery means very little if the person giving it hasn't actually made a genuine commitment. For Taurus, the ultimate luxury is simply knowing someone has chosen them completely and intends to stick around.",
+      "description": "Taurus almost always gets given the title track on this album, so Paper Rings gives them something a little more playful. Being ruled by Venus certainly gives them a soft spot for beauty and physical luxury, but giving them this song proves that material comfort is never their real priority and they crave emotional security just as much as the finer things in life. Expensive jewellery means very little if the person giving it hasn't actually made a genuine commitment. For Taurus, the ultimate luxury is simply knowing someone has chosen them completely and intends to stick around.",
       "secondChoice": "False God"
     },
     "folklore": {
       "song": "peace",
       "lyric": "“And you know that I’d swing with you for the fences, sit with you in the trenches”",
-      "description": "We've talked a lot about how Taurus loves other people, but peace is a brilliant look at how they actually view themselves. It captures them at their most vulnerable, refusing to promise a fairytale life while guaranteeing they will always show up and keep their word. Taurus knows that real stability has nothing to do with things being easy. Instead, it means being the steady anchor in the room when everything else gets chaotic. Even with all the quiet anxiety woven through the track, one thing is never in doubt - once a Taurus chooses you, their devotion runs deeper than anything.",
+      "description": "We've talked a lot about how Taurus loves other people, but peace is a brilliant look at how they actually view themselves. It captures them at their most vulnerable, refusing to promise a fairytale life while guaranteeing they will always show up and keep their word. Taurus knows that real stability has nothing to do with things being easy. Instead, it means being a steady presence in when everything else gets chaotic. Even with all the quiet anxiety woven through the track, one thing is never in doubt - once a Taurus chooses you, their devotion runs deeper than anything.",
       "secondChoice": "invisible string"
     },
     "evermore": {
@@ -136,23 +136,23 @@ window.songbookData = {
     "Midnights": {
       "song": "Sweet Nothing",
       "lyric": "“And the voices that implore, you should be doing more, to you I can admit that I’m just too soft for all of it”",
-      "description": "Once again, choosing Sweet Nothing for Taurus moves past the lazy stereotype that they only care about nice things. What Taurus actually wants is emotional safety and a relationship where they never have to perform just to prove their worth. Beneath all that famous stubbornness is a deeply gentle, Venus-ruled romantic. It also ties straight back to their folklore song by asking the exact same quiet question - can they simply exist in a room with someone without bringing anything to the table and still be loved?",
+      "description": "Once again, choosing Sweet Nothing for Taurus moves past the lazy stereotype that they only care about nice things. What Taurus usually prefers is emotional safety and a relationship where they never have to perform just to prove their worth. Beneath all that famous stubbornness is a deeply gentle, Venus-ruled romantic. It also ties straight back to their folklore song by asking the exact same quiet question - can they simply exist in a room with someone without bringing anything to the table and still be loved?",
       "secondChoice": "Maroon"
     },
     "The Tortured Poets Department": {
       "song": "Guilty As Sin?",
       "lyric": "“If it’s make believe, why does it feel like a vow we’ll both uphold somehow?”",
-      "description": "Guilty as Sin? is completely dripping with Venusian hedonism. Venus is primarily the planet of desire, and you could easily sum up this entire track with that single word. Because earth signs experience emotions so physically, the lyrics skip convoluted metaphors in favour of real sensory detail, describing a daydream so vividly you can practically feel it. That fantasy element is worth noting too. Taurus can sometimes move slowly in life and love, and this song sits right in the tension before anything actually happens, practically luxuriating in the buildup. It isn't loud or dramatic, just persistent and deeply sensual."
+      "description": "Guilty as Sin? is dripping with Venusian hedonism. Venus is primarily the planet of desire, and you could easily sum up this entire track with that single word. Because earth signs experience emotions so physically, the lyrics skip convoluted metaphors in favour of real sensory detail, describing a daydream so vividly you can almost feel it. That fantasy element is worth noting too. Taurus can sometimes move slowly in life and love, and this song sits right in the tension before anything actually happens, practically luxuriating in the buildup. It isn't loud or dramatic, just persistent and deeply sensual."
     },
     "The Anthology": {
       "song": "The Prophecy",
       "lyric": "“Change the prophecy, don’t want money, just someone who wants my company”",
-      "description": "Serving as a poignant penultimate chapter to the Taurus arc, The Prophecy strips everything down to the single question this sign has been asking all along: can I please just have something that lasts? Once again dismantling the myth of Taurus materialism, the track shows them turning away from fame, money, and glory in favour of something steady and secure. Usually too grounded to put much stock in fate, Taurus reaches The Prophecy when every practical, tangible effort has fallen short - yet even in heartbreak, their resilience refuses to let hope die out."
+      "description": "The Prophecy is a pretty devastating penultimate chapter for our Taurus arc. All along, the only thing they've been asking for is something that actually lasts. Once again, this choice pushes past the tired cliche of a materialistic earth sign. They're not chasing fame or fortune, just something steady and reliable that they can count on. Taurus isn't typically the type to leave things up to fate, yet this track is what happens when every practical effort they have made still hasn't worked. Even at rock bottom though, their fixed sign resilience refuses to fold. A lesser woman would've lost hope, but not Taurus."
     },
     "The Life of a Showgirl": {
       "song": "Wi$h Li$t",
       "lyric": "“I just want you … we tell the world to leave us the fuck alone and they do, wow”",
-      "description": "If there is any sign likely to tell the rest of the world to leave them alone, it is Taurus. After enduring the ache of The Prophecy, Wi$h Li$t finally delivers what Taurus has wanted - and deserved - from the very beginning. Every era in their arc has pointed toward the gap between what people assume Taurus desires and what they actually need. It isn’t the yachts, the awards, the fame, or the luxury labels, it is the quiet bliss of a safe place to land, a love that stays, and something real enough to build a life around - an answer to the prophecy at last.",
+      "description": "Before we even get into their closing chapter, if there's any sign in the zodiac that's going to tell you directly to leave them the fuck alone, it's definitely a Taurus. After putting them through one of the most devastating tracks on The Anthology, it's only fair that we finally give them what they actually deserve. Our entire Taurus journey comes down to the gap between what people assume they want and what they genuinely need. They don't care about the yacht life, the awards, or the luxury labels. All Taurus really needs is a safe place to land and a love steady enough to build a real life around - an answer to the prophecy, at last.",
       "secondChoice": "Elizabeth Taylor"
     }
   },
