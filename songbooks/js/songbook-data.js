@@ -178,7 +178,7 @@ window.songbookData = {
     "Red": {
       "song": "Holy Ground",
       "lyric": "“But sometimes I wonder how you think about it now and I see your face in every crowd”",
-      "description": "Holy Ground what happens when a Gemini looks back on an ex with genuine curiosity instead of heartbreak. Rather than wallowing in what they lost, they are completely fascinated by the rush of memories and everything that made the connection worth having in the first place. The track itself runs on that restless, fast-paced air-sign energy, blurring past and present together through rapid-fire snapshots and late-night conversations. Because Geminis process life by replaying the tape and turning every experience into a story worth telling, a breakup never feels like a total loss. Even if the romance ended, they still got an incredible chapter out of it.",
+      "description": "Holy Ground finds Gemini looking back on a past relationship with genuine curiosity instead of heartbreak. Instead of wallowing in what they've lost, they're completely fascinated by the rush of memories and everything that made the connection worth having in the first place. Past and present blur together through rapid fire snapshots and late night conversations, and because Gemini tends to process life by replaying the tape and turning every experience into a story worth telling, a breakup never feels like a total loss. Even if the romance ended, they still got an incredible chapter out of it.",
       "secondChoice": "Message In A Bottle"
     },
     "1989": {
