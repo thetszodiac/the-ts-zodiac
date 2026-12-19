@@ -142,12 +142,12 @@ window.songbookData = {
     "The Tortured Poets Department": {
       "song": "Guilty As Sin?",
       "lyric": "“If it’s make believe, why does it feel like a vow we’ll both uphold somehow?”",
-      "description": "Guilty as Sin? is dripping with Venusian hedonism. Venus is primarily the planet of desire, and you could easily sum up this entire track with that single word. Because earth signs experience emotions so physically, the lyrics skip convoluted metaphors in favour of real sensory detail, describing a daydream so vividly you can almost feel it. That fantasy element is worth noting too. Taurus can sometimes move slowly in life and love, and this song sits right in the tension before anything actually happens, practically luxuriating in the buildup. It isn't loud or dramatic, just persistent and deeply sensual."
+      "description": "Guilty as Sin? is dripping with Venusian hedonism. Venus is primarily the planet of desire, and you could easily sum up this entire track with that single word. Earth signs experience emotions so physically, and the lyrics hete skip convoluted metaphors in favour of real sensory detail, describing a daydream so vividly you can almost feel it. That fantasy element is worth noting too. Taurus can sometimes move slowly in life and love, and this song sits right in the tension before anything actually happens, practically luxuriating in the buildup. It isn't loud or dramatic, just persistent and deeply sensual."
     },
     "The Anthology": {
       "song": "The Prophecy",
       "lyric": "“Change the prophecy, don’t want money, just someone who wants my company”",
-      "description": "The Prophecy is a pretty devastating penultimate chapter for our Taurus arc. All along, the only thing they've been asking for is something that actually lasts. Once again, this choice pushes past the tired cliche of a materialistic earth sign. They're not chasing fame or fortune, just something steady and reliable that they can count on. Taurus isn't typically the type to leave things up to fate, yet this track is what happens when every practical effort they have made still hasn't worked. Even at rock bottom though, their fixed sign resilience refuses to fold. A lesser woman would've lost hope, but not Taurus."
+      "description": "The Prophecy is quite the devastating penultimate chapter for our Taurus arc. All along, the only thing they've been asking for is something that actually lasts. Once again, this choice pushes past the tired cliche of a materialistic earth sign. They're not chasing fame or fortune, just something steady and reliable that they can count on. Taurus isn't typically the type to leave things up to fate, yet this track is what happens when every practical effort they have made still hasn't worked. Even at rock bottom though, their fixed sign resilience refuses to fold. A lesser woman would've lost hope, but not Taurus."
     },
     "The Life of a Showgirl": {
       "song": "Wi$h Li$t",
@@ -160,25 +160,25 @@ window.songbookData = {
     "Debut": {
       "song": "Stay Beautiful",
       "lyric": "“And when you find everything you looked for I hope your life leads you back to my door, oh but if it don't… stay beautiful”",
-      "description": "Geminis are endlessly fascinated by people, and Stay Beautiful captures that curiosity at its sweetest. The entire track reads like a collection of small, affectionate observations - fitting for a sign ruled by Mercury, the planet that governs how we mentally and visually process the world around us. Carried by an airy lightness, Gemini isn’t trying to change their crush or even possess them; they are content simply to observe and be captivated without losing themselves in the process. Drawn to individuality and uniqueness, this is Gemini’s signature blessing - stay exactly who you are, and stay beautiful.",
+      "description": "Gemini is endlessly fascinated by people, and Stay Beautiful captures that curiosity down to the smallest detail. The entire track plays out like a mental scrapbook of little observations about a crush, which makes total sense for a sign ruled by Mercury, the planet that rules how we take in and process the world around us. There is an effortless, airy lightness running through the lyrics, and Gemini isn't trying to change this person or even lock them down into a relationship. They'rr completely content just watching from the sidelines, captivated by someone's individuality and genuinely hoping they stay exactly who they are.",
       "secondChoice": "Our Song"
     },
     "Fearless": {
       "song": "The Other Side of the Door",
       "lyric": "“I keep going back over the things we both said, and I remember the slamming door and all the things that I misread”",
-      "description": "The Other Side of the Door is Gemini’s planetary ruler, Mercury, translated straight into song format. Unfolding as a stream-of-consciousness rush of thoughts, memories, arguments, and reconciliations, the narrator wants to leave yet stays, argues, walks out, and immediately second-guesses every word. Rather than simple indecisiveness, this is how Gemini processes emotional chaos - through language, replay, and conversation. With an internal dialogue running around the clock, this track captures a Gemini arguing with themselves for four minutes straight, long after the door has slammed shut.",
+      "description": "The Other Side of the Door is basically Mercury, Gemini's planetary ruler, translated into song format. It plays out like a breathless stream of consciousness, bouncing rapidly from memories to petty arguments to desperate attempts at making up. What looks like simple indecisiveness actually perfectly reflects an air sign trying to process a chaotic relationship through language. Gemini lives inside a nonstop internal dialogue, and by the time the song ends we realise we've listened to someone argue with themselves for four minutes straight, long after the door has already slammed shut.",
       "secondChoice": "The Way I Loved You"
     },
     "Speak Now": {
       "song": "Speak Now",
       "lyric": "“Don’t wait or say a single vow, you need to hear me out and they said speak now”",
-      "description": "Outspoken, witty, chaotic, and restless, Speak Now is peak Gemini mischief. If any sign is going to crash a wedding, dramatically declare their feelings, and turn the entire spectacle into a story they’ll tell for the rest of their lives, it is Gemini. Between speaking their piece, making razor-sharp observations, and quietly side-eyeing the cupcake dress, Gemini may not always know when to stay quiet, yet they always know how to make an entrance.",
+      "description": "Outspoken, witty, chaotic, and restless, Speak Now is peak Gemini mischief. Just hear me out. If any sign is going to crash a wedding, dramatically declare their feelings, and then turn the entire spectacle into a story they’ll tell for the rest of their lives, it's Gemini. Between speaking their piece and making cutting observations about the cupcake dress, Gemini may not always know when to stay quiet, but they do always know how to make an entrance.",
       "secondChoice": "The Story Of Us"
     },
     "Red": {
       "song": "Holy Ground",
       "lyric": "“But sometimes I wonder how you think about it now and I see your face in every crowd”",
-      "description": "Holy Ground finds Gemini looking back on a past relationship with genuine curiosity rather than grief or bitterness. Instead of dwelling on what was lost, they remain fascinated by the story, the memories, and the spark that made the connection unforgettable. Pulsing with restless, fast-paced Gemini momentum, past and present blur together in a rush of conversations, places, and fleeting moments. Gemini processes life by replaying it, analysing it, and turning it into a story worth telling - meaning even when a romance ends, they still walk away with an incredible chapter.",
+      "description": "Holy Ground what happens when a Gemini looks back on an ex with genuine curiosity instead of heartbreak. Rather than wallowing in what they lost, they are completely fascinated by the rush of memories and everything that made the connection worth having in the first place. The track itself runs on that restless, fast-paced air-sign energy, blurring past and present together through rapid-fire snapshots and late-night conversations. Because Geminis process life by replaying the tape and turning every experience into a story worth telling, a breakup never feels like a total loss. Even if the romance ended, they still got an incredible chapter out of it.",
       "secondChoice": "Message In A Bottle"
     },
     "1989": {
