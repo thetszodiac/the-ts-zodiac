@@ -7,77 +7,77 @@ window.songbookData = {
     "Debut": {
       "song": "Picture To Burn",
       "lyric": "“So watch me strike a match on all my wasted time, as far as I’m concerned you’re just another picture to burn”",
-      "description": "Picture to Burn is pure unfiltered Mars energy from the very first second. There's no slow build or quiet brooding here, mostly because Aries would rather start a fight than sit around stewing in their feelings. But beneath all the loud threats and bravado, this song nails a very specific Aries reality - as the baby of the zodiac, they ate surprisingly sensitive to rejection. This is the ultimate anthem for a bruised Aries ego, delivering their verdict with blunt, immediate honesty.",
+      "description": "Picture To Burn is pure fire sign energy from the very first second. There's no slow build or quiet brooding, mostly because Aries would rather confront someone directly than sit around stewing in their feelings. But beneath all the confidence and loud threats, this song touches on a very specific Aries trait. As the baby of the zodiac, they're surprisingly sensitive to rejection. It's the ultimate anthem for a bruised Aries ego, delivering their verdict with their signature blunt honesty.",
       "secondChoice": "Should’ve Said No"
     },
     "Fearless": {
       "song": "The Way I Loved You",
       "lyric": "“He’s charming and endearing and I’m comfortable... but I miss screaming and fighting and kissing in the rain”",
-      "description": "The title track might be the obvious Aries choice on this album, but The Way I Loved You gets at something much more accurate - for a fire sign, an overly comfortable relationship can feel like a slow death. On paper, the polite, predictable guy is everything Aries should want, yet they can't stop missing the chaos that actually made their pulse race. They crave high-voltage passion and the kind of all-consuming momentum that makes it worth acting a little recklessly. For them, a dramatic fight in the rain is vastly preferable to another quiet sensible dinner.",
+      "description": "The title track might be the obvious Aries choice on this album, but The Way I Loved You captures how, for them, an overly comfortable relationship can feel like a slow death. On paper the polite, predictable guy is everything Aries should want, yet they can't stop missing the one that actually made their pulse race. They crave the kind of all-consuming passion that makes it worth acting a little recklessly, and they'll happily trade another quiet sensible dinner for screaming and fighting and kissing in the rain.",
       "secondChoice": "Fearless"
     },
     "Speak Now": {
       "song": "Sparks Fly",
       "lyric": "“Drop everything now, meet me in the pouring rain, kiss me on the sidewalk”",
-      "description": "Aries has a notorious habit of recognising a terrible idea and going through with it purely for the plot, and Sparks Fly is the perfect soundtrack to that impulse. Drawn to instant chemistry and first instincts, they need someone unpredictable enough to hold their attention from the very first second. It isn't that they miss the warning signs - it's just that for a Mars-ruled sign, the thrill is way too magnetic to ignore. Aries just wants to see what happens when those sparks catch fire.",
+      "description": "Aries has a notorious habit of recognising a terrible idea but then going through with it anyway. Sparks Fly is the perfect soundtrack to that impulse. Drawn to instant chemistry and first instincts, they need someone unpredictable enough to hold their attention from the very first second. It's not that they don't see the warning signs, but the thrill is way too magnetic to ignore and Aries just wants to see what happens when those sparks catch fire.",
       "secondChoice": "Electric Touch"
     },
     "Red": {
       "song": "Treacherous",
       "lyric": "“And I just think you should, think you should know that nothing safe is worth the drive”",
-      "description": "Treacherous finds Aries once again knowingly steering straight towards danger, only this time the facade has slipped. Beneath their bravado, this song zooms in on the exact moment someone genuinely gets under their skin. It isn't just about chasing an easy adrenaline rush anymore. Instead, this is Aries slowly surrendering to a connection that feels terrifying precisely because it matters, and that slow-building bridge hits like the exact second they realise they're in way too deep.",
+      "description": "Treacherous finds Aries once again knowingly steering straight towards danger, but beneath their bravado, this song pinpoints the exact moment someone genuinely gets under their skin. It isn't just about chasing an easy adrenaline rush anymore. Instead this is Aries slowly surrendering to a connection that feels terrifying because it actually matters. The danger might be part of the attraction, but we start to see glimpses of their softer, more vulnerable side.",
       "secondChoice": "I Knew You Were Trouble"
     },
     "1989": {
       "song": "Blank Space",
       "lyric": "“So it’s gonna be forever or it’s gonna go down in flames, you can tell me when it’s over if the high was worth the pain”",
-      "description": "Blank Space absolutely nails the explosive, all-or-nothing temperament of an Aries. Both the song and the sign are driven by pure confidence and a willingness to do the thing just to see what happens. Aries loves loudly and reacts fast, bringing an electric energy into every room they walk into, and by the time that pen click hits, it's clear we're watching an Aries write their own plot twist in real time.",
+      "description": "Blank Space perfectly captures the explosive, all-or-nothing temperament of an Aries. Both the song and the sign are driven by pure confidence and a willingness to do the thing just to see what happens. Aries loves loudly and reacts quickly, bringing a certain chaos and excitement wherever they go, and this song is practically a daring invitation for someone to join them and embrace the madness.",
       "secondChoice": "Bad Blood"
     },
     "reputation": {
       "song": "I Did Something Bad",
       "lyric": "“I can feel the flames on my skin, crimson red paint on my lips, if a man talks shit then I owe him nothing”",
-      "description": "InDid Something Bad is completely unapologetic, refusing to waste a single second worrying about playing the villain in someone else's story. An Aries doesn't care about universal approval as long as they're following their own instincts. When met with opposition, a fire sign rarely backs down. Instead, they double down, light the match, and practically dare you to try harder.",
+      "description": "Oh come on. I Did Something Bad was practically written for Aries. It’s completely unapologetic, refusing to waste a single second worrying about being the villain in someone else’s story. Aries doesn’t need universal approval, they just need to know they’re staying true to themselves. Bold, reactive, and always ready to meet a challenge head-on, they won't flinch if you threaten to set them on fire. They’ll double down and dare you to light them up over and over again.",
       "secondChoice": "Gorgeous"
     },
     "Lover": {
       "song": "The Man",
       "lyric": "“I’d be a fearless leader, I’d be an alpha type, when everyone believes ya, what’s that like?”",
-      "description": "Governed by Mars, Aries naturally gravitates toward leadership, initiative, and forging their own path. <i>The Man</i> channels that assertive, trailblazing drive while questioning the double standards that appear the second an Aries is told they’re being “too much.” Unwilling to shrink inside other people’s expectations, this sign would far rather rewrite the rules than ask permission to play the game.",
+      "description": "Aries is ruled by Mars, so no song captures that bold, assertive energy better than The Man. With a natural instinct to take charge and forge their own path, they'll immediately push back as soon as they start feeling like someone is second-guessing them. They refuse to shrink themselves to fit outdated expectations or blindly follow double standards that make zero sense, and they would much rather burn the rulebook altogether than sit around waiting for permission to play the game.",
       "secondChoice": "Afterglow"
     },
     "folklore": {
       "song": "my tears ricochet",
       "lyric": "“I didn’t have it in myself to go with grace, and so the battleships will sink beneath the waves”",
-      "description": "Aries is famous for a temper that burns hot and fast, yet a much deeper rupture happens when someone violates their core values of honesty and directness. Because Aries communicates plainly and expects the same in return, a calculated betrayal causes their respect to vanish instantly. Even in defeat, Aries refuses to go quietly - confronting the fallout head-on and making sure the betrayer is left sitting with the truth of what happened.",
+      "description": "Aries is famous for a temper that burns hot and fast, but things get much colder when someone betrays their core values of honesty and respect. That’s where my tears ricochet comes in. Because they are so straightforward, they tend to say exactly what they mean and expect that same directness in return. When someone crosses that line through a calculated betrayal, their loyalty doesn't just fade, it vanishes permanently. Even if they lost the battle, an Aries is still going to confront things head-on and lay out every ugly truth.",
       "secondChoice": "mad woman"
     },
     "evermore": {
       "song": "closure",
       "lyric": "“Don’t treat me like some situation that needs to be handled”",
-      "description": "While this track is not a fan favourite, <i>closure</i> captures the uncompromising Aries refusal to let someone rebuild a bridge once trust is broken. Beneath its intentionally messy production, the track is an exercise in self-possession. Aries chooses independence over reconciliation, firm boundaries over an insincere apology, and personal autonomy over letting someone else dictate the terms of an ending.",
+      "description": "While this track is not a fan favourite, closure reflects Aries' outright refusal to let someone rebuild a bridge they already burned to the ground. Even though the production itself sounds messy and chaotic, Aries never actually loses their power here. Instead of accepting a fake apology just to keep the peace, they choose their own independence and lock the door on their own terms. They don't need the neat, polite ending because actually, they're fine with their spite.",
       "secondChoice": "it’s time to go"
     },
     "Midnights": {
       "song": "The Great War",
       "lyric": "“There’s no morning glory, it was war it wasn’t fair, and we will never go back to that bloodshed, crimson clover”",
-      "description": "Ruled by Mars, the planet of war, Aries looks like an obvious match for <i>The Great War</i> - yet the connection runs much deeper than simply embracing conflict. Despite their outward bravado, Aries doesn’t trust easily. When their heart feels threatened, their instinct is to meet that threat with direct confrontation. What makes this track resonate so deeply is its evolved-Aries arc - recognising when the fiercest enemy in the room is sometimes themselves, and choosing peace without losing their fire.",
+      "description": "Aries is ruled by Mars, the planet of war, which makes The Great War seem like an obvious pick. But looking past the surface gives us some greater insights. Despite seeming fearless, they rarely trust easily, so their first instinct when feeling threatened is usually direct confrontation. What makes this track so good is the character arc for a healed Aries, where they've recognised their biggest enemy is sometimes themselves. Here, their heart has survived the battle and consciously chosen peace without losing any of their spark.",
       "secondChoice": "Bejeweled"
     },
     "The Tortured Poets Department": {
       "song": "But Daddy I Love Him",
       "lyric": "“I’d rather burn my whole life down than listen to one more second of all this bitching and moaning”",
-      "description": "At its core, <i>But Daddy I Love Him</i> is less about recklessness and more about radical personal agency. While Mars rules aggression, it also governs autonomy - Aries would far rather make their own messy choices and deal with the fallout than let outside opinions dictate their life. Rarely asking for permission and seldom seeking forgiveness, Aries treats unsolicited resistance as an immediate invitation to do the thing anyway."
+      "description": "But Daddy I Love Him isn't just Aries being stereotypically angry or reckless, it captures the very Aries refusal to let anyone else dictate the terms of their life. Mars does rule aggression, but it also champions personal agency. They would much rather make a messy choice on their own and deal with the fallout themselves than let someone else call the shots. They aren't in the habit of asking for permission and they definitely aren't asking for forgiveness afterwards, but oh my god you should see your faces."
     },
     "The Anthology": {
       "song": "Cassandra",
       "lyric": "“When it’s burn the bitch they’re shrieking, when the truth comes out, it’s quiet”",
-      "description": "While perhaps an unexpected pick, <i>Cassandra</i> speaks directly to Aries’s role as the pioneer of the zodiac. Though not prophetic in the mythical sense, Aries possesses sharp instincts and the rare courage to voice uncomfortable truths long before anyone else is ready to hear them. More importantly, they won’t back down when met with resistance or dismissal, even if nobody is listening. It’s an oft-overlooked facet of Aries energy - the willingness to take the social risk and speak up alone, even if it costs them. And naturally, no sign savours an “I told you so” quite like Aries once the truth inevitably surfaces."
+      "description": "While Cassandra might seem an unconventional choice, as the first sign of the zodiac, Aries is the ultimate pioneer. They might not be prophetic in a literal sense, yet they have razor sharp instincts and the nerve to call out uncomfortable truths long before anyone else is ready to hear them. Even when people push back or try to shut them down, Aries refuses to back off. It's a side of the sign that rarely gets enough credit - taking the risk to stand completely alone just to say what needs to be said. And let's be honest, no sign savours an “I told you so” quite like Aries."
     },
     "The Life of a Showgirl": {
       "song": "Actually Romantic",
       "lyric": "“It’s actually sweet, all the time you’ve spent on me, it’s honestly wild, all the effort you’ve put in”",
-      "description": "If there's one golden rule with Aries, it’s that coming for them guarantees they will lock horns with you. <i>Actually Romantic</i> delivers a fiery clapback to anyone making jokes at their expense - where other signs might shrink away from conflict, Aries meets it directly. The track’s core message is pure Aries defiance - attempting to insult them only proves how much space they occupy in your head, which automatically makes them the winner. Driven by unshakeable self-worth and a refusal to let outside opinions define them, it’s a fitting closing chapter for Aries.",
+      "description": "One thing people learn quickly about Aries is that if you come for them, they're going to lock horns with you. Actually Romantic is a fiery clapback to someone making jokes at their expense, and while other signs might shy away from the drama, a fire sign meets it head on. There is a distinctly Aries logic running through the whole song: you tried to insult me, accidentally gave me your undivided attention, and somehow made me the winner. It’s their unshakeable self worth and refusal to let someone else’s opinion define them that really shine here, making it a fitting end for our Aries journey.",
       "secondChoice": "CANCELLED!"
     }
   },
