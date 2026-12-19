@@ -124,25 +124,25 @@ window.songbookData = {
     "folklore": {
       "song": "peace",
       "lyric": "“And you know that I’d swing with you for the fences, sit with you in the trenches”",
-      "description": "We've talked a lot about how Taurus loves other people, so peace is a brilliant look at how they actually view themselves. It captures them at their most vulnerable, refusing to promise a fairytale life while guaranteeing they will always show up and keep their word. Taurus knows that real stability has nothing to do with things being easy. Instead, it means being the steady anchor in the room when everything else gets chaotic. Even with all the quiet anxiety woven through the track, one thing is never in doubt - once a Taurus chooses you, their devotion runs deeper than anything.",
+      "description": "We've talked a lot about how Taurus loves other people, but peace is a brilliant look at how they actually view themselves. It captures them at their most vulnerable, refusing to promise a fairytale life while guaranteeing they will always show up and keep their word. Taurus knows that real stability has nothing to do with things being easy. Instead, it means being the steady anchor in the room when everything else gets chaotic. Even with all the quiet anxiety woven through the track, one thing is never in doubt - once a Taurus chooses you, their devotion runs deeper than anything.",
       "secondChoice": "invisible string"
     },
     "evermore": {
       "song": "ivy",
       "lyric": "“My house of stone, your ivy grows, and now I’m covered in you”",
-      "description": "This might be the most natural pick on the entire album, because ivy is practically rooted in fixed earth energy. Setting the affair aspect aside, the imagery of the plant itself tells the whole story. It grows slowly and almost imperceptibly until it's suddenly established and impossible to pull out. Because fixed signs are notoriously resistant to change, there's something wildly fitting about the tension between clinging to a safe, predictable life and a feeling that quietly overtakes it anyway. A Taurus rarely chases love down - they just look up one day and realise it has already taken over the whole house.",
+      "description": "This might be the most natural pick on the entire album, because ivy is practically rooted in fixed earth energy. Setting the affair aspect aside, the imagery of the plant itself tells the whole story. It grows slowly and almost imperceptibly until it's suddenly established and impossible to pull out. Because fixed signs are notoriously resistant to change, there's something wildly fitting about the tension between clinging to a safe, predictable life and a feeling that quietly overtakes it anyway. Taurus rarely chases love down - they just look up one day and realise it has already taken over the whole house.",
       "secondChoice": "tolerate it"
     },
     "Midnights": {
       "song": "Sweet Nothing",
       "lyric": "“And the voices that implore, you should be doing more, to you I can admit that I’m just too soft for all of it”",
-      "description": "Continuing to move past the cliché that Taurus only cares about material luxuries, Sweet Nothing highlights what this sign actually craves: stability, emotional safety, and a sanctuary where they never have to perform to prove their worth. Behind their reputation for stubbornness lies a deeply gentle, sensual nature - they are ruled by Venus, after all. Pairing seamlessly with peace, this track asks the quintessential Taurus question: can they simply exist beside someone as they are and still be loved?",
+      "description": "Once again, choosing Sweet Nothing for Taurus moves past the lazy stereotype that they only care about nice things. What Taurus actually wants is emotional safety and a relationship where they never have to perform just to prove their worth. Beneath all that famous stubbornness is a deeply gentle, Venus-ruled romantic. It also ties straight back to their folklore song by asking the exact same quiet question - can they simply exist in a room with someone without bringing anything to the table and still be loved?",
       "secondChoice": "Maroon"
     },
     "The Tortured Poets Department": {
       "song": "Guilty As Sin?",
       "lyric": "“If it’s make believe, why does it feel like a vow we’ll both uphold somehow?”",
-      "description": "Guilty As Sin? is dripping with Venusian hedonism. Ruled by the planet of desire, Taurus experiences emotions viscerally and physically - something mirrored in the song’s tactile imagery, which grounds even a daydream in bodily sensation. Just as fitting is the pacing - Taurus is notorious for moving slowly in romance, and this track lingers right in the delicious anticipation before anything actually happens. Quiet yet persistent and deeply sensual, it captures Taurus to perfection."
+      "description": "Guilty as Sin? is completely dripping with Venusian hedonism. Venus is primarily the planet of desire, and you could easily sum up this entire track with that single word. Because earth signs experience emotions so physically, the lyrics skip convoluted metaphors in favour of real sensory detail, describing a daydream so vividly you can practically feel it. That fantasy element is worth noting too. Taurus can sometimes move slowly in life and love, and this song sits right in the tension before anything actually happens, practically luxuriating in the buildup. It isn't loud or dramatic, just persistent and deeply sensual."
     },
     "The Anthology": {
       "song": "The Prophecy",
