@@ -184,31 +184,31 @@ window.songbookData = {
     "1989": {
       "song": "Wonderland",
       "lyric": "“Haven’t you heard what becomes of curious minds? Ooh didn’t it all seem new and exciting?”",
-      "description": "Diving headfirst down the rabbit hole into an unfamiliar world serves as the ultimate metaphor for Gemini’s endless curiosity and fascination with new people, ideas, and experiences. Drawn to the unknown and energised by possibility, Gemini is always eager to follow an intriguing path just to see where it leads. Beneath that adventurous spirit, however, lies the classic Gemini overthinking spiral - questioning, dissecting, and wondering whether they have wandered too far. At its peak, a Gemini mind can become every bit as much of a maze as Wonderland itself.",
+      "description": "Curiouser and curiouser! Diving headfirst into a chaotic world is the perfect metaphor for Gemini's endless love for new ideas and unfamiliar people. They tend to be naturally drawn to the unknown, always eager to chase a new path just to see where it leads. Underneath all that adventurous energy though, sits the classic Mercury ruled overthinking spiral, endlessly second-guessing whether they have gone way too far. By the time the bridge hits, it's clear their own mind has become just as much of a maze as Wonderland itself.",
       "secondChoice": "I Wish You Would"
     },
     "reputation": {
       "song": "Getaway Car",
       "lyric": "“We were jet-set, Bonnie and Clyde, until I switched to the other side, to the other side, it’s no surprise I turned you in”",
-      "description": "As a mutable air sign, Gemini thrives on movement, variety, and constant mental stimulation. Allergic to boredom or stagnation, the moment a situation begins to feel limiting, Gemini is already scouting the exit - chasing reinvention and the rush of something new. Famous for its duality, Gemini energy is woven straight into the architecture of Getaway Car: logic versus emotion, stability versus excitement, feeling trapped versus plotting an escape. Sometimes they aren’t simply driving away - they’re either flying or dying in a getaway car.",
+      "description": "As a mutable air sign, Gemini thrives on constant movement and mental stimulation. They usually hate feeling stagnant, so the second a relationship starts to feel like a dead end, they're already mapping out the exit route. Gemini is also frequently labelled as the sign of duality, and Getaway Car is practically built around those competing impulses: logic versus emotion, stability versus chaos, and the urge to stay versus the itch to run. Gemini would also likely have no problems ditching someone in a motel bar after stealing their keys.",
       "secondChoice": "…Ready For It?"
     },
     "Lover": {
       "song": "Cruel Summer",
       "lyric": "“Fever dream high in the quiet of the night, you know that I caught it”",
-      "description": "Chaotic romantic energy, chronic overthinking, and pretending to be completely breezy while spiralling internally - Cruel Summer checks every Gemini box. The track captures Gemini’s habit of experiencing attraction as a mental rush long before they have sorted out what they actually feel, packing excitement, contradiction, and a million competing thoughts into every verse. It sounds like someone actively trying to reason themselves out of catching feelings while becoming more emotionally invested by the second. Gemini can analyse an emotion to death, yet eventually the mental gymnastics give way and the truth comes tumbling out.",
+      "description": "Chaotic romantic energy? Tick. Secretly chronically overthinking? Tick. Pretending they’re completely fine while internally spiralling? Tick. Cruel Summer captures Gemini’s tendency to experience love as something mentally exhilarating before they’ve even had time to figure out what they actually feel. There’s excitement, uncertainty, contradiction, and a million different thoughts happening at once. The entire song feels like someone trying to reason themselves out of a relationship while simultaneously becoming more emotionally invested by the second. Gemini can analyse a feeling to death, but eventually, even they can't stop the truth from tumbling out.",
       "secondChoice": "London Boy"
     },
     "folklore": {
       "song": "the 1",
       "lyric": "“In my defense I have none for never leaving well enough alone, but it would’ve been fun if you would’ve been the one”",
-      "description": "What makes the 1 unmistakably Gemini is that it never demands an answer. Rather than a desperate plea to rewrite history or a bitter post-mortem on what went wrong, the track is pure, reflective curiosity. Looking back on an old connection, it weighs the choices left unmade and wonders about the alternate timelines that might have unfolded. Naturally captivated by possibilities and what-ifs, Gemini treats memory as a thoughtful exploration of another reality - imagining it, analysing it, and appreciating the story that almost was.",
+      "description": "The most Gemini thing about the 1 is that it never demands a neat resolution. It isn't a desperate plea to rewrite history or a bitter rant about everything that went wrong. Instead it's driven by pure curiosity, looking back on an old flame simply to trace the alternate timelines that could have unfolded. Gemini isn't afraid to consider the possibilities and the different versions of a story that might have played out. Rather than getting weighed down with regret, the whole track feels like a passing mental detour, imagining another reality just to appreciate the story that almost was.",
       "secondChoice": "exile"
     },
     "evermore": {
       "song": "long story short",
       "lyric": "“Pushed from the precipice, climbed right back up the cliff, long story short, I survived”",
-      "description": "Much like the 1, long story short unfolds like an animated catch-up with a friend over coffee or cocktails, darting effortlessly between past and present. While Gemini shares its planetary ruler Mercury with Virgo, Virgo’s communication tends to be methodical and measured, whereas Gemini is quick-witted, kinetic, and charismatic - opting for lively storytelling over heavy introspection. And anyone who knows a Gemini has heard first hand the classic “long story short” preface followed immediately by an uninterrupted four-minute monologue.",
+      "description": "Much like our folklore pick for Gemini, long story short also jumps effortlessly between the past and the present. Gemini shares Mercury as a planetary ruler with Virgo, but where Virgo is methodical and measured in how they communicate, Gemini is fast moving and sharp witted. That exact energy drives this entire track. It’s charismatic storytelling rather than an introspective examination. And we’ve all probably had a conversation with a Gemini where they said “long story short” then monologued for 4 minutes straight.",
       "secondChoice": "dorothea"
     },
     "Midnights": {
