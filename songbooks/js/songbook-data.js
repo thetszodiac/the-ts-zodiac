@@ -208,7 +208,7 @@ window.songbookData = {
     "evermore": {
       "song": "long story short",
       "lyric": "“Pushed from the precipice, climbed right back up the cliff, long story short, I survived”",
-      "description": "Much like our folklore pick for Gemini, long story short also jumps effortlessly between the past and the present. Gemini shares Mercury as a planetary ruler with Virgo, but where Virgo is methodical and measured in how they communicate, Gemini is fast moving and sharp witted. That exact energy drives this entire track. It’s charismatic storytelling rather than an introspective examination. And we’ve all probably had a conversation with a Gemini where they said “long story short” then monologued for 4 minutes straight.",
+      "description": "Much like our folklore pick for Gemini, long story short also jumps effortlessly between the past and the present. Gemini shares Mercury as a planetary ruler with Virgo, but where Virgo is methodical and measured in how they communicate, Gemini is fast moving and sharp witted. That exact energy drives this entire track. It’s charismatic storytelling as opppsed to an introspective examination. And we’ve all probably had a conversation with a Gemini where they said “long story short” then monologued for 4 minutes straight.",
       "secondChoice": "dorothea"
     },
     "Midnights": {
