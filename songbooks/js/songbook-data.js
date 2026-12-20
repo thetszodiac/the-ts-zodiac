@@ -4,7 +4,7 @@ window.songbookData = {
     "Debut": {
       "song": "Picture To Burn",
       "lyric": "“So watch me strike a match on all my wasted time, as far as I’m concerned you’re just another picture to burn”",
-      "description": "Picture To Burn is pure fire sign energy from the opening guitar riff. There's no slow build or quiet brooding, mostly because Aries would rather confront someone directly than sit around stewing in their feelings. But beneath all the confidence and loud threats, this song touches on a very specific Aries trait. As the baby of the zodiac, they're surprisingly sensitive to rejection. It's the ultimate anthem for a bruised Aries ego, delivering their verdict with their signature blunt honesty.",
+      "description": "Picture To Burn is pure fire sign energy from the opening guitar riff. There's no slow build or quiet brooding, mostly because Aries would rather confront someone directly than sit around stewing in their feelings. But beneath all the confidence and loud threats, this song touches on a very specific Aries trait. As the baby of the zodiac, they're surprisingly sensitive to rejection. It's the ultimate anthem for a bruised Aries ego, delivering their opinions - “I hate thay stupid old pickup truck you never let me drive” - with their signature blunt honesty.",
       "secondChoice": "Should’ve Said No"
     },
     "Fearless": {
